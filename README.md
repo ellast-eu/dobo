@@ -23,7 +23,7 @@ Application Android **100 % hors-ligne** pour réviser seule le sabre coréen en
 - [x] **(b) Quiz, écoute et compte** : QCM reliés à la répétition espacée, écoute à rappels croissants, compte chronométré avec record, prononciation embarquée
 - [x] **(c) Scène 3D** : dojang, mannequin articulé + mokgeom, 9 postures estimées, transitions 0,25×–1×, fantôme, repères, éditeur de pose, quiz « quelle posture ? »
 - [x] **(c+) Manuels de 1790** : sabre à deux mains du *Muyedobotongji*, 15 gravures, séquence originale traduite, quiz
-- [x] **(c+) Coupes animées** : les 5 begi de la blanche et de la jaune joués en 3D avec la trace de la lame, quiz « quelle coupe ? »
+- [x] **(c+) Coupes animées** : 9 begi joués en 3D avec la trace de la lame (dont les enchaînements de base jwa-woo, sam-dan, gwang-ja et i-eo begi), quiz « quelle coupe ? »
 - [x] **(c+) Pratiquantes réalistes** : 4 personnages en dobok noir au choix dans les Réglages, animés par les mêmes poses que le mannequin
 - [ ] (d) Mode grade (passage blanche → jaune)
 - [ ] (e) Export Android signé (APK + AAB)
@@ -83,13 +83,13 @@ Corps, peaux, cheveux, yeux, cils et sourcils : ressources MakeHuman Community s
 
 ![Coupes](docs/screenshots/coupes_saseon.png)
 
-Dans l'onglet Postures, la bascule **Coupes (begi)** liste les coupes : jeong-myeon begi (blanche), puis hoengdan, saseon, ollyeo et naeryeo begi (jaune). Toucher une coupe la joue une fois : départ en ki-ma se, armé, puis la coupe. Un **ruban doré** montre la surface balayée par la lame. **Rejouer**, les boutons d'étape (Départ, Armé, Coupe) et la vitesse (0,25×–1×) servent à décortiquer le geste. Le quiz « quelle coupe ? » joue le mouvement en boucle.
+Dans l'onglet Postures, la bascule **Coupes (begi)** liste les coupes : jeong-myeon, jwa-woo, sam-dan, hoengdan, gwang-ja et i-eo begi (blanche), puis saseon, ollyeo et naeryeo begi (jaune). Toucher une coupe la joue une fois : départ en ki-ma se, armé, puis la coupe. Un **ruban doré** montre la surface balayée par la lame. **Rejouer**, les boutons d'étape (Départ, Armé, Coupe) et la vitesse (0,25×–1×) servent à décortiquer le geste. Le quiz « quelle coupe ? » joue le mouvement en boucle.
 
 `data/coupes.json` : chaque coupe renvoie à son entrée de vocabulaire (`vocab`, d'où viennent le nom coréen et le grade) et contient une suite d'**étapes** au format des poses ci-dessous. Une étape `"passage": true` guide l'arc de la lame sans bouton. `duree` est en secondes à 1×.
 
 Les étapes de passage sont nombreuses (au plus 15° de lame entre deux) : sans elles, chaque articulation tourne par son plus court chemin et le sabre peut passer à travers le corps au lieu de passer au-dessus de la tête. Un test rejoue chaque coupe image par image et vérifie que la lame ne traverse ni le tronc, ni la tête, ni les jambes, et ne touche pas le sol.
 
-Seule **jeong-myeon begi** est décrite en détail dans une source en ligne : armé au-dessus du front, lame le long du dos, fin à environ 15° sous l'horizontale, mains devant le ventre. Les quatre autres trajectoires sont **déduites de leur nom** : la fiche l'indique. Toutes restent `verified: false`.
+**Jeong-myeon begi** est décrite en détail dans une source en ligne : armé au-dessus du front, lame le long du dos, fin à environ 15° sous l'horizontale, mains devant le ventre. **Jwa-woo, sam-dan, gwang-ja et i-eo begi** suivent les descriptions de haidonggumdo.nz (*Basic Pattern*) et de deux cafés Daum coréens, reformulées : obliques à 15°, arrêt au plexus, enchaînements. Pour gwang-ja (ordre des diagonales) et i-eo begi (deux coupes frontales avec un pas, ou avant puis arrière), les sources divergent : la fiche l'indique. I-eo begi part de ja-yeon se et se déplace (champ `racine` des cibles). Hoengdan, saseon, ollyeo et naeryeo begi restent **déduites de leur nom**. Toutes restent `verified: false`.
 
 Pour recaler une coupe : modifier les cibles dans `tools/coupes_cibles.json` (position du poing droit, direction de la lame), puis
 `godot --headless --path . -s tools/cut_lab.gd -- poses.json` et `python3 tools/build_coupes.py poses.json`.

@@ -25,13 +25,13 @@ func _ready() -> void:
 
 	# Page de garde : nom de l'appli au pinceau, sceau, sous-titre.
 	var hero := UiKit.hbox(18)
-	hero.add_child(UiKit.brush_label("Dobo", 72, UiKit.TEXT))
+	hero.add_child(UiKit.brush_label("무예도보", 72, UiKit.TEXT))
 	var seal := UiKit.seal("圖譜", 58)
 	seal.size_flags_vertical = SIZE_SHRINK_CENTER
 	hero.add_child(seal)
 	left.add_child(hero)
 	var sub := Label.new()
-	sub.text = "Carnet de révision de sabre coréen"
+	sub.text = "Dobo · carnet de révision de sabre coréen"
 	sub.add_theme_font_override("font", UiKit.serif_font())
 	sub.add_theme_font_size_override("font_size", 20)
 	sub.add_theme_color_override("font_color", UiKit.GOLD)

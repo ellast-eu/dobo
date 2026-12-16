@@ -48,7 +48,7 @@ L'interface reprend l'esthétique d'un dojang coréen :
 - **Panneaux :** laque sombre à filets de laiton, comme la garde du sabre.
 - **Couleurs :** vermillon des temples (단청) pour l'accent, jade pour les réussites.
 - **Titres :** chaque écran porte un mot coréen au pinceau (*Nanum Brush Script*) et un titre français à empattements (*Gowun Batang*), soulignés d'un trait de pinceau.
-- **Marque :** un sceau rouge 圖譜 (*dobo*, « recueil illustré », dernier mot du titre du *Muyedobotongji* de 1790). L'icône et l'écran de démarrage sont générés par `tools/make_brand.py`.
+- **Marque :** un sceau rouge 圖譜 (*dobo*, « recueil illustré », dernier mot du titre du *Muyedobotongji* de 1790). À côté, 무예도보 (*Muye Dobo*, « recueil illustré des arts martiaux », début de ce titre) au pinceau. L'icône et l'écran de démarrage sont générés par `tools/make_brand.py`.
 
 Le hangeul à apprendre reste en Noto Sans KR, pour la lisibilité. Les trois polices sont sous licence OFL.
 

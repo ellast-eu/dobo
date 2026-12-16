@@ -179,7 +179,7 @@ func _build_nav() -> Control:
 	# Marque : sceau + nom de l'appli au pinceau.
 	var brand := UiKit.hbox(10)
 	brand.add_child(UiKit.seal("圖譜", 46))
-	var name := UiKit.brush_label("Dobo", 46, UiKit.TEXT)
+	var name := UiKit.brush_label("무예도보", 46, UiKit.TEXT)
 	name.size_flags_vertical = SIZE_SHRINK_CENTER
 	brand.add_child(name)
 	_title = brand

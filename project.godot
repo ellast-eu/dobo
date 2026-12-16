@@ -1,0 +1,54 @@
+; Engine configuration file.
+; Projet : Dobo — Godot 4.7
+
+config_version=5
+
+[application]
+
+config/name="Dobo"
+config/description="Carnet de révision de sabre coréen, 100 % hors-ligne."
+config/version="0.6.0"
+config/build="local"
+run/main_scene="res://src/ui/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/icon="res://assets/brand/icon_512.png"
+boot_splash/bg_color=Color(0.059, 0.051, 0.043, 1)
+boot_splash/image="res://assets/brand/splash.png"
+boot_splash/fullsize=false
+boot_splash/use_filter=true
+
+[audio]
+
+general/text_to_speech=true
+
+[autoload]
+
+Settings="*res://src/autoload/settings.gd"
+ContentDB="*res://src/autoload/content_db.gd"
+ProgressStore="*res://src/autoload/progress_store.gd"
+Tts="*res://src/autoload/tts.gd"
+
+[display]
+
+window/size/viewport_width=800
+window/size/viewport_height=800
+window/size/window_width_override=1280
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=6
+
+[gui]
+
+theme/custom_font="res://assets/fonts/NotoSansKR-subset.ttf"
+common/drop_mouse_on_gui_input_disabled=true
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/vram_compression/import_etc2_astc=true

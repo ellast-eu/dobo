@@ -1,0 +1,361 @@
+{
+ "_note": "Généré par tools/generate_audio.py — ne pas éditer à la main.",
+ "engine": "sherpa-onnx 2.0.3",
+ "model": "sherpa-onnx-supertonic-3-tts-int8-2026-05-11",
+ "voice": 1,
+ "steps": 8,
+ "speeds": {
+  "normal": 0.95,
+  "lent": 0.7
+ },
+ "clips": {
+  "총재": {
+   "normal": "res://assets/audio/ko/6a29eebdcf9a.normal.ogg",
+   "lent": "res://assets/audio/ko/6a29eebdcf9a.lent.ogg"
+  },
+  "총관장": {
+   "normal": "res://assets/audio/ko/54b2c8d2ae19.normal.ogg",
+   "lent": "res://assets/audio/ko/54b2c8d2ae19.lent.ogg"
+  },
+  "관장": {
+   "normal": "res://assets/audio/ko/2c22e96f35ee.normal.ogg",
+   "lent": "res://assets/audio/ko/2c22e96f35ee.lent.ogg"
+  },
+  "사범": {
+   "normal": "res://assets/audio/ko/2a6e6cac0c5f.normal.ogg",
+   "lent": "res://assets/audio/ko/2a6e6cac0c5f.lent.ogg"
+  },
+  "교범": {
+   "normal": "res://assets/audio/ko/6dbe3f308f32.normal.ogg",
+   "lent": "res://assets/audio/ko/6dbe3f308f32.lent.ogg"
+  },
+  "수련생": {
+   "normal": "res://assets/audio/ko/806e4e542b8a.normal.ogg",
+   "lent": "res://assets/audio/ko/806e4e542b8a.lent.ogg"
+  },
+  "차렷": {
+   "normal": "res://assets/audio/ko/5df47ab012fd.normal.ogg",
+   "lent": "res://assets/audio/ko/5df47ab012fd.lent.ogg"
+  },
+  "경례": {
+   "normal": "res://assets/audio/ko/1838ecbf672d.normal.ogg",
+   "lent": "res://assets/audio/ko/1838ecbf672d.lent.ogg"
+  },
+  "바로": {
+   "normal": "res://assets/audio/ko/a5c615301f28.normal.ogg",
+   "lent": "res://assets/audio/ko/a5c615301f28.lent.ogg"
+  },
+  "준비": {
+   "normal": "res://assets/audio/ko/0ea2b7790fc0.normal.ogg",
+   "lent": "res://assets/audio/ko/0ea2b7790fc0.lent.ogg"
+  },
+  "시작": {
+   "normal": "res://assets/audio/ko/e89cc866baab.normal.ogg",
+   "lent": "res://assets/audio/ko/e89cc866baab.lent.ogg"
+  },
+  "그만": {
+   "normal": "res://assets/audio/ko/a5c180e705dc.normal.ogg",
+   "lent": "res://assets/audio/ko/a5c180e705dc.lent.ogg"
+  },
+  "발도": {
+   "normal": "res://assets/audio/ko/20d6a20edb4d.normal.ogg",
+   "lent": "res://assets/audio/ko/20d6a20edb4d.lent.ogg"
+  },
+  "착검": {
+   "normal": "res://assets/audio/ko/fccb89b30f25.normal.ogg",
+   "lent": "res://assets/audio/ko/fccb89b30f25.lent.ogg"
+  },
+  "기합": {
+   "normal": "res://assets/audio/ko/71f92e995009.normal.ogg",
+   "lent": "res://assets/audio/ko/71f92e995009.lent.ogg"
+  },
+  "자세 바꿔서": {
+   "normal": "res://assets/audio/ko/4da2202ac29d.normal.ogg",
+   "lent": "res://assets/audio/ko/4da2202ac29d.lent.ogg"
+  },
+  "뒤로 돌아 도복 정리": {
+   "normal": "res://assets/audio/ko/9d9f4a43c4c3.normal.ogg",
+   "lent": "res://assets/audio/ko/9d9f4a43c4c3.lent.ogg"
+  },
+  "정면 베기": {
+   "normal": "res://assets/audio/ko/a30b430fe066.normal.ogg",
+   "lent": "res://assets/audio/ko/a30b430fe066.lent.ogg"
+  },
+  "횡단 베기": {
+   "normal": "res://assets/audio/ko/6916aea68d20.normal.ogg",
+   "lent": "res://assets/audio/ko/6916aea68d20.lent.ogg"
+  },
+  "사선 베기": {
+   "normal": "res://assets/audio/ko/c4ab7bd0e6cf.normal.ogg",
+   "lent": "res://assets/audio/ko/c4ab7bd0e6cf.lent.ogg"
+  },
+  "올려 베기": {
+   "normal": "res://assets/audio/ko/a3622e0b35c9.normal.ogg",
+   "lent": "res://assets/audio/ko/a3622e0b35c9.lent.ogg"
+  },
+  "내려 베기": {
+   "normal": "res://assets/audio/ko/6f2b8f4e063b.normal.ogg",
+   "lent": "res://assets/audio/ko/6f2b8f4e063b.lent.ogg"
+  },
+  "찌르기": {
+   "normal": "res://assets/audio/ko/363fab934c14.normal.ogg",
+   "lent": "res://assets/audio/ko/363fab934c14.lent.ogg"
+  },
+  "막기": {
+   "normal": "res://assets/audio/ko/2618fc9984aa.normal.ogg",
+   "lent": "res://assets/audio/ko/2618fc9984aa.lent.ogg"
+  },
+  "앞으로": {
+   "normal": "res://assets/audio/ko/f8cff4953cd9.normal.ogg",
+   "lent": "res://assets/audio/ko/f8cff4953cd9.lent.ogg"
+  },
+  "뒤로": {
+   "normal": "res://assets/audio/ko/8411beea5e0d.normal.ogg",
+   "lent": "res://assets/audio/ko/8411beea5e0d.lent.ogg"
+  },
+  "좌로": {
+   "normal": "res://assets/audio/ko/5eb0852aef6f.normal.ogg",
+   "lent": "res://assets/audio/ko/5eb0852aef6f.lent.ogg"
+  },
+  "우로": {
+   "normal": "res://assets/audio/ko/0e39349a4296.normal.ogg",
+   "lent": "res://assets/audio/ko/0e39349a4296.lent.ogg"
+  },
+  "천천히": {
+   "normal": "res://assets/audio/ko/1dcbc740f342.normal.ogg",
+   "lent": "res://assets/audio/ko/1dcbc740f342.lent.ogg"
+  },
+  "빠르게": {
+   "normal": "res://assets/audio/ko/de1ae880ef37.normal.ogg",
+   "lent": "res://assets/audio/ko/de1ae880ef37.lent.ogg"
+  },
+  "도복": {
+   "normal": "res://assets/audio/ko/23b845405fb7.normal.ogg",
+   "lent": "res://assets/audio/ko/23b845405fb7.lent.ogg"
+  },
+  "도장": {
+   "normal": "res://assets/audio/ko/518a115a9931.normal.ogg",
+   "lent": "res://assets/audio/ko/518a115a9931.lent.ogg"
+  },
+  "띠": {
+   "normal": "res://assets/audio/ko/a28ac5a7de1a.normal.ogg",
+   "lent": "res://assets/audio/ko/a28ac5a7de1a.lent.ogg"
+  },
+  "목검": {
+   "normal": "res://assets/audio/ko/4cfd8a2f9caf.normal.ogg",
+   "lent": "res://assets/audio/ko/4cfd8a2f9caf.lent.ogg"
+  },
+  "진검": {
+   "normal": "res://assets/audio/ko/2b4832c338f8.normal.ogg",
+   "lent": "res://assets/audio/ko/2b4832c338f8.lent.ogg"
+  },
+  "감사합니다": {
+   "normal": "res://assets/audio/ko/8311e7f7e1ed.normal.ogg",
+   "lent": "res://assets/audio/ko/8311e7f7e1ed.lent.ogg"
+  },
+  "단전호흡": {
+   "normal": "res://assets/audio/ko/86538cb1048f.normal.ogg",
+   "lent": "res://assets/audio/ko/86538cb1048f.lent.ogg"
+  },
+  "하나": {
+   "normal": "res://assets/audio/ko/e78498f904fe.normal.ogg",
+   "lent": "res://assets/audio/ko/e78498f904fe.lent.ogg"
+  },
+  "일": {
+   "normal": "res://assets/audio/ko/06cf3e90de6e.normal.ogg",
+   "lent": "res://assets/audio/ko/06cf3e90de6e.lent.ogg"
+  },
+  "둘": {
+   "normal": "res://assets/audio/ko/f8bf7a93905e.normal.ogg",
+   "lent": "res://assets/audio/ko/f8bf7a93905e.lent.ogg"
+  },
+  "이": {
+   "normal": "res://assets/audio/ko/6c0cd2af1e1b.normal.ogg",
+   "lent": "res://assets/audio/ko/6c0cd2af1e1b.lent.ogg"
+  },
+  "셋": {
+   "normal": "res://assets/audio/ko/0b4af546d3ed.normal.ogg",
+   "lent": "res://assets/audio/ko/0b4af546d3ed.lent.ogg"
+  },
+  "삼": {
+   "normal": "res://assets/audio/ko/59463e84fb8f.normal.ogg",
+   "lent": "res://assets/audio/ko/59463e84fb8f.lent.ogg"
+  },
+  "넷": {
+   "normal": "res://assets/audio/ko/ca5eea5b5296.normal.ogg",
+   "lent": "res://assets/audio/ko/ca5eea5b5296.lent.ogg"
+  },
+  "사": {
+   "normal": "res://assets/audio/ko/ec488add9d1d.normal.ogg",
+   "lent": "res://assets/audio/ko/ec488add9d1d.lent.ogg"
+  },
+  "다섯": {
+   "normal": "res://assets/audio/ko/fbbd1d1816e0.normal.ogg",
+   "lent": "res://assets/audio/ko/fbbd1d1816e0.lent.ogg"
+  },
+  "오": {
+   "normal": "res://assets/audio/ko/4a3ea882accc.normal.ogg",
+   "lent": "res://assets/audio/ko/4a3ea882accc.lent.ogg"
+  },
+  "여섯": {
+   "normal": "res://assets/audio/ko/23bcb56d5961.normal.ogg",
+   "lent": "res://assets/audio/ko/23bcb56d5961.lent.ogg"
+  },
+  "육": {
+   "normal": "res://assets/audio/ko/959f80bb167c.normal.ogg",
+   "lent": "res://assets/audio/ko/959f80bb167c.lent.ogg"
+  },
+  "일곱": {
+   "normal": "res://assets/audio/ko/c0ee2d76b9a3.normal.ogg",
+   "lent": "res://assets/audio/ko/c0ee2d76b9a3.lent.ogg"
+  },
+  "칠": {
+   "normal": "res://assets/audio/ko/4259dd769cec.normal.ogg",
+   "lent": "res://assets/audio/ko/4259dd769cec.lent.ogg"
+  },
+  "여덟": {
+   "normal": "res://assets/audio/ko/796c92dfb2ea.normal.ogg",
+   "lent": "res://assets/audio/ko/796c92dfb2ea.lent.ogg"
+  },
+  "팔": {
+   "normal": "res://assets/audio/ko/c6d6e215b12b.normal.ogg",
+   "lent": "res://assets/audio/ko/c6d6e215b12b.lent.ogg"
+  },
+  "아홉": {
+   "normal": "res://assets/audio/ko/c52d6e38a4a3.normal.ogg",
+   "lent": "res://assets/audio/ko/c52d6e38a4a3.lent.ogg"
+  },
+  "구": {
+   "normal": "res://assets/audio/ko/e8b701a28309.normal.ogg",
+   "lent": "res://assets/audio/ko/e8b701a28309.lent.ogg"
+  },
+  "열": {
+   "normal": "res://assets/audio/ko/cfc1e124a640.normal.ogg",
+   "lent": "res://assets/audio/ko/cfc1e124a640.lent.ogg"
+  },
+  "십": {
+   "normal": "res://assets/audio/ko/bda0208a5c6a.normal.ogg",
+   "lent": "res://assets/audio/ko/bda0208a5c6a.lent.ogg"
+  },
+  "열하나": {
+   "normal": "res://assets/audio/ko/a77d3610ab97.normal.ogg",
+   "lent": "res://assets/audio/ko/a77d3610ab97.lent.ogg"
+  },
+  "십일": {
+   "normal": "res://assets/audio/ko/d1c2a15c47ba.normal.ogg",
+   "lent": "res://assets/audio/ko/d1c2a15c47ba.lent.ogg"
+  },
+  "열둘": {
+   "normal": "res://assets/audio/ko/a46ceaa7c174.normal.ogg",
+   "lent": "res://assets/audio/ko/a46ceaa7c174.lent.ogg"
+  },
+  "십이": {
+   "normal": "res://assets/audio/ko/9caa972ad079.normal.ogg",
+   "lent": "res://assets/audio/ko/9caa972ad079.lent.ogg"
+  },
+  "열셋": {
+   "normal": "res://assets/audio/ko/6b635f283661.normal.ogg",
+   "lent": "res://assets/audio/ko/6b635f283661.lent.ogg"
+  },
+  "십삼": {
+   "normal": "res://assets/audio/ko/83ff63712eef.normal.ogg",
+   "lent": "res://assets/audio/ko/83ff63712eef.lent.ogg"
+  },
+  "열넷": {
+   "normal": "res://assets/audio/ko/ef35ccfedc6e.normal.ogg",
+   "lent": "res://assets/audio/ko/ef35ccfedc6e.lent.ogg"
+  },
+  "십사": {
+   "normal": "res://assets/audio/ko/15c383dcd8ca.normal.ogg",
+   "lent": "res://assets/audio/ko/15c383dcd8ca.lent.ogg"
+  },
+  "열다섯": {
+   "normal": "res://assets/audio/ko/54826c255f7f.normal.ogg",
+   "lent": "res://assets/audio/ko/54826c255f7f.lent.ogg"
+  },
+  "십오": {
+   "normal": "res://assets/audio/ko/97de453149bf.normal.ogg",
+   "lent": "res://assets/audio/ko/97de453149bf.lent.ogg"
+  },
+  "열여섯": {
+   "normal": "res://assets/audio/ko/a6c810007445.normal.ogg",
+   "lent": "res://assets/audio/ko/a6c810007445.lent.ogg"
+  },
+  "십육": {
+   "normal": "res://assets/audio/ko/e16c51a1345a.normal.ogg",
+   "lent": "res://assets/audio/ko/e16c51a1345a.lent.ogg"
+  },
+  "열일곱": {
+   "normal": "res://assets/audio/ko/b224aab4bd7b.normal.ogg",
+   "lent": "res://assets/audio/ko/b224aab4bd7b.lent.ogg"
+  },
+  "십칠": {
+   "normal": "res://assets/audio/ko/c0141c0549c2.normal.ogg",
+   "lent": "res://assets/audio/ko/c0141c0549c2.lent.ogg"
+  },
+  "열여덟": {
+   "normal": "res://assets/audio/ko/a7612b8b5cef.normal.ogg",
+   "lent": "res://assets/audio/ko/a7612b8b5cef.lent.ogg"
+  },
+  "십팔": {
+   "normal": "res://assets/audio/ko/b97f04f14f7f.normal.ogg",
+   "lent": "res://assets/audio/ko/b97f04f14f7f.lent.ogg"
+  },
+  "열아홉": {
+   "normal": "res://assets/audio/ko/0f116ccdbe6e.normal.ogg",
+   "lent": "res://assets/audio/ko/0f116ccdbe6e.lent.ogg"
+  },
+  "십구": {
+   "normal": "res://assets/audio/ko/68cf34669a3a.normal.ogg",
+   "lent": "res://assets/audio/ko/68cf34669a3a.lent.ogg"
+  },
+  "스물": {
+   "normal": "res://assets/audio/ko/8404eee1047e.normal.ogg",
+   "lent": "res://assets/audio/ko/8404eee1047e.lent.ogg"
+  },
+  "이십": {
+   "normal": "res://assets/audio/ko/ec4e46b9065e.normal.ogg",
+   "lent": "res://assets/audio/ko/ec4e46b9065e.lent.ogg"
+  },
+  "기마세": {
+   "normal": "res://assets/audio/ko/c0f824babf84.normal.ogg",
+   "lent": "res://assets/audio/ko/c0f824babf84.lent.ogg"
+  },
+  "자연세": {
+   "normal": "res://assets/audio/ko/182b75b08d9e.normal.ogg",
+   "lent": "res://assets/audio/ko/182b75b08d9e.lent.ogg"
+  },
+  "대도세": {
+   "normal": "res://assets/audio/ko/58742d0da86b.normal.ogg",
+   "lent": "res://assets/audio/ko/58742d0da86b.lent.ogg"
+  },
+  "소도세": {
+   "normal": "res://assets/audio/ko/92873b90db96.normal.ogg",
+   "lent": "res://assets/audio/ko/92873b90db96.lent.ogg"
+  },
+  "조천세": {
+   "normal": "res://assets/audio/ko/da039982525c.normal.ogg",
+   "lent": "res://assets/audio/ko/da039982525c.lent.ogg"
+  },
+  "지하세": {
+   "normal": "res://assets/audio/ko/dafd1b1d5436.normal.ogg",
+   "lent": "res://assets/audio/ko/dafd1b1d5436.lent.ogg"
+  },
+  "범세": {
+   "normal": "res://assets/audio/ko/9158f7d3f0ff.normal.ogg",
+   "lent": "res://assets/audio/ko/9158f7d3f0ff.lent.ogg"
+  },
+  "복호세": {
+   "normal": "res://assets/audio/ko/61e5d619d346.normal.ogg",
+   "lent": "res://assets/audio/ko/61e5d619d346.lent.ogg"
+  },
+  "금계독립팔상세": {
+   "normal": "res://assets/audio/ko/7aee249be3f7.normal.ogg",
+   "lent": "res://assets/audio/ko/7aee249be3f7.lent.ogg"
+  },
+  "안녕하세요": {
+   "normal": "res://assets/audio/ko/e9a95de0add7.normal.ogg",
+   "lent": "res://assets/audio/ko/e9a95de0add7.lent.ogg"
+  }
+ }
+}

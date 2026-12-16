@@ -1,0 +1,90 @@
+[
+ {
+  "id": "confirmee",
+  "age": 35,
+  "macro": {
+   "gender": 0.0,
+   "muscle": 0.68,
+   "weight": 0.45,
+   "height": 0.641,
+   "proportions": 0.75,
+   "asian": 1.0,
+   "caucasian": 0.0,
+   "african": 0.0,
+   "cupsize": 0.45,
+   "firmness": 0.6
+  },
+  "skin": "young_asian_female",
+  "hair": "rehmanpolanski_hair_bun_brown/rehmanpolanski_hair_bun_brown.mhclo",
+  "hair_value": 0.1,
+  "hair_sat": 0.5,
+  "eyebrows": "eyebrow004",
+  "eyes": "brown"
+ },
+ {
+  "id": "eleve",
+  "age": 22,
+  "macro": {
+   "gender": 0.0,
+   "muscle": 0.55,
+   "weight": 0.38,
+   "height": 0.585,
+   "proportions": 0.7,
+   "asian": 0.0,
+   "caucasian": 1.0,
+   "african": 0.0,
+   "cupsize": 0.4,
+   "firmness": 0.6
+  },
+  "skin": "young_caucasian_female",
+  "hair": "ponytail01/ponytail01.mhclo",
+  "hair_value": 1.0,
+  "hair_sat": 1.0,
+  "eyebrows": "eyebrow002",
+  "eyes": "bluegreen"
+ },
+ {
+  "id": "maitresse",
+  "age": 50,
+  "macro": {
+   "gender": 0.0,
+   "muscle": 0.62,
+   "weight": 0.58,
+   "height": 0.568,
+   "proportions": 0.6,
+   "asian": 0.5,
+   "caucasian": 0.0,
+   "african": 0.5,
+   "cupsize": 0.5,
+   "firmness": 0.45
+  },
+  "skin": "onlytheghosts_middle_aged_eurasian_female",
+  "hair": "short02/short02.mhclo",
+  "hair_value": 1.15,
+  "hair_sat": 0.0,
+  "eyebrows": "eyebrow006",
+  "eyes": "brownlight"
+ },
+ {
+  "id": "combattante",
+  "age": 28,
+  "macro": {
+   "gender": 0.0,
+   "muscle": 0.75,
+   "weight": 0.45,
+   "height": 0.555,
+   "proportions": 0.8,
+   "asian": 0.0,
+   "caucasian": 0.0,
+   "african": 1.0,
+   "cupsize": 0.45,
+   "firmness": 0.65
+  },
+  "skin": "young_african_female",
+  "hair": "afro01/afro01.mhclo",
+  "hair_value": 0.35,
+  "hair_sat": 0.6,
+  "eyebrows": "eyebrow007",
+  "eyes": "brown"
+ }
+]

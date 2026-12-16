@@ -1,0 +1,52 @@
+{
+  "_source": "EUHGA, euhaidong.com/about/vocabulary (noms, romanisation, sens). Hangeul ajouté d'après la romanisation.",
+  "_verification": {
+    "_note": "\"verified\" d'une entrée = romanisation et sens repris de la source EUHGA. Le hangeul de ce fichier n'est pas couvert : bandeau affiché tant que hangeul=false.",
+    "hangeul": false
+  },
+  "vocab": [
+    { "id": "titre_chongjae",    "cat": "titres",    "hangeul": "총재",   "roman": "Chong-jae (nim)",   "fr": "Président de la fédération mondiale", "grade_min": "blanche", "verified": true },
+    { "id": "titre_chongkwanjang","cat": "titres",   "hangeul": "총관장", "roman": "Chong Kwanjang (nim)","fr": "Maître responsable de l'association nationale", "grade_min": "blanche", "verified": true },
+    { "id": "titre_kwanjang",    "cat": "titres",    "hangeul": "관장",   "roman": "Kwanjang (nim)",    "fr": "Maître du dojang", "grade_min": "blanche", "verified": true },
+    { "id": "titre_sabeom",      "cat": "titres",    "hangeul": "사범",   "roman": "Sabeom (nim)",      "fr": "Instructeur du dojang", "grade_min": "blanche", "verified": true },
+    { "id": "titre_kyobeom",     "cat": "titres",    "hangeul": "교범",   "roman": "Kyobeom (nim)",     "fr": "Instructeur assistant", "grade_min": "blanche", "verified": true },
+    { "id": "titre_suryeonsaeng","cat": "titres",    "hangeul": "수련생", "roman": "Su-ryeon-saeng",    "fr": "Élève, pratiquant", "grade_min": "blanche", "verified": true },
+
+    { "id": "cmd_charyeot",  "cat": "commandes", "hangeul": "차렷", "roman": "Cha-ryeot", "fr": "Garde-à-vous", "grade_min": "blanche", "verified": true },
+    { "id": "cmd_gyeongnye", "cat": "commandes", "hangeul": "경례", "roman": "Gyong-nye", "fr": "Saluez", "grade_min": "blanche", "verified": true },
+    { "id": "cmd_baro",      "cat": "commandes", "hangeul": "바로", "roman": "Paro",      "fr": "Repos, retour en position prêt", "grade_min": "blanche", "verified": true },
+    { "id": "cmd_junbi",     "cat": "commandes", "hangeul": "준비", "roman": "Jun-bi",    "fr": "Prêt", "grade_min": "blanche", "verified": true },
+    { "id": "cmd_sijak",     "cat": "commandes", "hangeul": "시작", "roman": "Shi-jak",   "fr": "Commencez", "grade_min": "blanche", "verified": true },
+    { "id": "cmd_geuman",    "cat": "commandes", "hangeul": "그만", "roman": "Geuman",    "fr": "Stop", "grade_min": "blanche", "verified": true },
+    { "id": "cmd_baldo",     "cat": "commandes", "hangeul": "발도", "roman": "Bal-do",    "fr": "Dégainez", "grade_min": "blanche", "verified": true },
+    { "id": "cmd_chakgeom",  "cat": "commandes", "hangeul": "착검", "roman": "Chak-gum",  "fr": "Rengainez", "grade_min": "blanche", "verified": true },
+    { "id": "cmd_gyeonjeok", "cat": "commandes", "hangeul": "",     "roman": "Gyeon-jeok","fr": "En garde", "grade_min": "blanche", "verified": false, "todo": "hangeul à confirmer" },
+    { "id": "cmd_kihap",     "cat": "commandes", "hangeul": "기합", "roman": "Ki-hab",    "fr": "Cri énergétique (expiration courte), souvent avec une coupe", "grade_min": "blanche", "verified": true },
+    { "id": "cmd_jase_bakkwo","cat": "commandes","hangeul": "자세 바꿔서", "roman": "Jase bak-gwo-seo", "fr": "Pivoter pour faire face à l'arrière", "grade_min": "blanche", "verified": false },
+    { "id": "cmd_dobok",     "cat": "commandes", "hangeul": "뒤로 돌아 도복 정리", "roman": "Duirodora dobok jeong-ni", "fr": "Se retourner et rajuster son dobok", "grade_min": "blanche", "verified": false },
+
+    { "id": "coupe_jeongmyeon","cat": "coupes", "hangeul": "정면 베기", "roman": "Jeong-myun begi", "fr": "Coupe droite (frontale)", "grade_min": "blanche", "verified": false },
+    { "id": "coupe_hoengdan",  "cat": "coupes", "hangeul": "횡단 베기", "roman": "Hweng-dan begi",  "fr": "Coupe horizontale", "grade_min": "jaune", "verified": false },
+    { "id": "coupe_saseon",    "cat": "coupes", "hangeul": "사선 베기", "roman": "Sa-seon begi",    "fr": "Coupe diagonale", "grade_min": "jaune", "verified": false },
+    { "id": "coupe_ollyeo",    "cat": "coupes", "hangeul": "올려 베기", "roman": "Ollyeo begi",     "fr": "Coupe montante", "grade_min": "jaune", "verified": false },
+    { "id": "coupe_naeryeo",   "cat": "coupes", "hangeul": "내려 베기", "roman": "Nae-ryeo begi",   "fr": "Coupe descendante", "grade_min": "jaune", "verified": false },
+    { "id": "tech_jjireugi",   "cat": "coupes", "hangeul": "찌르기",   "roman": "Jji-reu-gi",      "fr": "Estoc", "grade_min": "jaune", "verified": false },
+    { "id": "tech_makgi",      "cat": "coupes", "hangeul": "막기",     "roman": "Mak-gi",          "fr": "Blocage", "grade_min": "jaune", "verified": false },
+
+    { "id": "dep_ap",   "cat": "deplacements", "hangeul": "앞으로", "roman": "Ap-peu-ro", "fr": "Vers l'avant", "grade_min": "blanche", "verified": true },
+    { "id": "dep_dwi",  "cat": "deplacements", "hangeul": "뒤로",   "roman": "Dwi-ro",    "fr": "Vers l'arrière", "grade_min": "blanche", "verified": true },
+    { "id": "dep_jwa",  "cat": "deplacements", "hangeul": "좌로",   "roman": "Jwa-ro",    "fr": "Vers la gauche", "grade_min": "blanche", "verified": true },
+    { "id": "dep_u",    "cat": "deplacements", "hangeul": "우로",   "roman": "Wu-ro",     "fr": "Vers la droite", "grade_min": "blanche", "verified": true },
+    { "id": "adv_slow", "cat": "deplacements", "hangeul": "천천히", "roman": "Cheun-cheun-hee", "fr": "Lentement", "grade_min": "blanche", "verified": true },
+    { "id": "adv_fast", "cat": "deplacements", "hangeul": "빠르게", "roman": "Bbaa-reu-ge",     "fr": "Rapidement", "grade_min": "blanche", "verified": true },
+
+    { "id": "mat_dobok",  "cat": "materiel", "hangeul": "도복", "roman": "Dobok",  "fr": "Tenue d'entraînement", "grade_min": "blanche", "verified": true },
+    { "id": "mat_dojang", "cat": "materiel", "hangeul": "도장", "roman": "Dojang", "fr": "Salle d'entraînement", "grade_min": "blanche", "verified": true },
+    { "id": "mat_tti",    "cat": "materiel", "hangeul": "띠",   "roman": "Tti",    "fr": "Ceinture", "grade_min": "blanche", "verified": true },
+    { "id": "mat_mokgeom","cat": "materiel", "hangeul": "목검", "roman": "Mokgeom","fr": "Sabre en bois", "grade_min": "blanche", "verified": true },
+    { "id": "mat_jingeom","cat": "materiel", "hangeul": "진검", "roman": "Jingeom","fr": "Sabre réel (lame tranchante)", "grade_min": "noire_1dan", "verified": true },
+
+    { "id": "div_kamsa",  "cat": "politesse", "hangeul": "감사합니다", "roman": "Kamsa hamnida", "fr": "Merci", "grade_min": "blanche", "verified": true },
+    { "id": "div_danjeon","cat": "politesse", "hangeul": "단전호흡",   "roman": "Danjeon hoheup", "fr": "Respiration abdominale (méditation)", "grade_min": "blanche", "verified": true }
+  ]
+}

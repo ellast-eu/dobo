@@ -1,0 +1,27 @@
+{
+  "_source": "EUHGA - euhaidong.com/about/vocabulary (romanisation EUHGA)",
+  "_extension": "11 à 20 ajoutés le 2026-12-14 (verified:false) : formés sur le modèle de 1–10, à confirmer en cours.",
+  "_note": "Natif = pour compter (coupes, répétitions). Sino-coréen = nombres en tant que tels (grades, numéros de formes).",
+  "numbers": [
+    { "value": 1,  "native": { "hangeul": "하나", "roman": "Ha-na" },    "sino": { "hangeul": "일", "roman": "Il" },   "verified": true },
+    { "value": 2,  "native": { "hangeul": "둘",   "roman": "Dool" },     "sino": { "hangeul": "이", "roman": "Ee" },   "verified": true },
+    { "value": 3,  "native": { "hangeul": "셋",   "roman": "Set" },      "sino": { "hangeul": "삼", "roman": "Sam" },  "verified": true },
+    { "value": 4,  "native": { "hangeul": "넷",   "roman": "Net" },      "sino": { "hangeul": "사", "roman": "Sa" },   "verified": true },
+    { "value": 5,  "native": { "hangeul": "다섯", "roman": "Da-seot" },  "sino": { "hangeul": "오", "roman": "Oh" },   "verified": true },
+    { "value": 6,  "native": { "hangeul": "여섯", "roman": "Yeo-seot" }, "sino": { "hangeul": "육", "roman": "Yook" }, "verified": true },
+    { "value": 7,  "native": { "hangeul": "일곱", "roman": "Il-gop" },   "sino": { "hangeul": "칠", "roman": "Chil" }, "verified": true },
+    { "value": 8,  "native": { "hangeul": "여덟", "roman": "Yeo-dol" },  "sino": { "hangeul": "팔", "roman": "Pal" },  "verified": true },
+    { "value": 9,  "native": { "hangeul": "아홉", "roman": "A-hop" },    "sino": { "hangeul": "구", "roman": "Koo" },  "verified": true },
+    { "value": 10, "native": { "hangeul": "열",   "roman": "Yeol" },     "sino": { "hangeul": "십", "roman": "Ship" }, "verified": true },
+    { "value": 11, "native": { "hangeul": "열하나", "roman": "Yeol-ha-na" }, "sino": { "hangeul": "십일", "roman": "Ship-il" }, "verified": false, "todo": "Composé à partir de 1–10, hors source EUHGA : à faire valider." },
+    { "value": 12, "native": { "hangeul": "열둘", "roman": "Yeol-dool" }, "sino": { "hangeul": "십이", "roman": "Ship-ee" }, "verified": false, "todo": "Composé à partir de 1–10, hors source EUHGA : à faire valider." },
+    { "value": 13, "native": { "hangeul": "열셋", "roman": "Yeol-set" }, "sino": { "hangeul": "십삼", "roman": "Ship-sam" }, "verified": false, "todo": "Composé à partir de 1–10, hors source EUHGA : à faire valider." },
+    { "value": 14, "native": { "hangeul": "열넷", "roman": "Yeol-net" }, "sino": { "hangeul": "십사", "roman": "Ship-sa" }, "verified": false, "todo": "Composé à partir de 1–10, hors source EUHGA : à faire valider." },
+    { "value": 15, "native": { "hangeul": "열다섯", "roman": "Yeol-da-seot" }, "sino": { "hangeul": "십오", "roman": "Ship-oh" }, "verified": false, "todo": "Composé à partir de 1–10, hors source EUHGA : à faire valider." },
+    { "value": 16, "native": { "hangeul": "열여섯", "roman": "Yeol-yeo-seot" }, "sino": { "hangeul": "십육", "roman": "Ship-yook" }, "verified": false, "todo": "Composé à partir de 1–10, hors source EUHGA. 십육 se prononce [심뉵] (sim-nyuk)." },
+    { "value": 17, "native": { "hangeul": "열일곱", "roman": "Yeol-il-gop" }, "sino": { "hangeul": "십칠", "roman": "Ship-chil" }, "verified": false, "todo": "Composé à partir de 1–10, hors source EUHGA : à faire valider." },
+    { "value": 18, "native": { "hangeul": "열여덟", "roman": "Yeol-yeo-dol" }, "sino": { "hangeul": "십팔", "roman": "Ship-pal" }, "verified": false, "todo": "Composé à partir de 1–10, hors source EUHGA : à faire valider." },
+    { "value": 19, "native": { "hangeul": "열아홉", "roman": "Yeol-a-hop" }, "sino": { "hangeul": "십구", "roman": "Ship-koo" }, "verified": false, "todo": "Composé à partir de 1–10, hors source EUHGA : à faire valider." },
+    { "value": 20, "native": { "hangeul": "스물", "roman": "Seu-mul" }, "sino": { "hangeul": "이십", "roman": "Ee-ship" }, "verified": false, "todo": "Hors source EUHGA. 스물 est une forme propre (pas « 열열 »), 이십 = « deux dix »." }
+  ]
+}

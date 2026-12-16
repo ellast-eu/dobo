@@ -1,0 +1,11 @@
+Prononciations coréennes (assets/audio/ko/*.ogg)
+
+Générées hors ligne par tools/generate_audio.py avec :
+- sherpa-onnx (Apache License 2.0) — https://github.com/k2-fsa/sherpa-onnx
+- modèle Supertonic 3 de Supertone Inc. (OpenRAIL-M) — https://huggingface.co/Supertone/supertonic-3
+
+Le modèle n'est pas redistribué ici ; seuls les sons produits le sont. Conformément à la
+licence OpenRAIL-M, ces sons ne doivent pas servir à des usages interdits par ses
+restrictions d'usage (tromperie, usurpation d'identité vocale, etc.).
+
+Il s'agit de synthèse vocale : la prononciation est à confirmer à l'oreille auprès du sabeom-nim.

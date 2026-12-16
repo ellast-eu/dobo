@@ -1,0 +1,473 @@
+{
+  "_source": "Muyedobotongji 武藝圖譜通志 (1790), vol. 2, 雙手刀 : scans de l'exemplaire de la bibliothèque de l'université de Tsukuba ; version coréenne 武藝圖譜通志諺解 (1790), transcription akorn.bab2min.pe.kr/doc/338 ; dates : Encyclopédie de la culture coréenne (encykorea.aks.ac.kr).",
+  "_note": "Textes et gravures de 1790 : domaine public. Le texte original (hanja) est transcrit des scans ; les noms, sens et traductions françaises sont un travail du projet, à relire (verified:false). La séquence suit le 譜 de 1790, découpé comme la version coréenne de la même année.",
+  "ouvrages": [
+    {
+      "id": "muyejebo",
+      "hanja": "武藝諸譜",
+      "hangeul": "무예제보",
+      "roman": "Muyejebo",
+      "annee": "1598",
+      "compilateur": "Han Gyo (한교), sur ordre du roi Seonjo",
+      "contenu": "Le plus ancien manuel coréen de combat : 6 arts, dont le long sabre 長刀 (jangdo), appelé plus tard 雙手刀.",
+      "note": "Proposé au classement Trésor national en 2021."
+    },
+    {
+      "id": "muyejebo_sokjip",
+      "hanja": "武藝諸譜飜譯續集",
+      "hangeul": "무예제보번역속집",
+      "roman": "Muyejebo beonyeok sokjip",
+      "annee": "vers 1610",
+      "compilateur": "Choe Gi-nam (최기남), bureau d'entraînement militaire",
+      "contenu": "Complément : poing, cimeterre, sabre japonais (倭劒), avec traduction en coréen.",
+      "note": "Classé Trésor (보물) en 2001."
+    },
+    {
+      "id": "muyesinbo",
+      "hanja": "武藝新譜",
+      "hangeul": "무예신보",
+      "roman": "Muyesinbo",
+      "annee": "1759",
+      "compilateur": "sous l'autorité du prince héritier Sado",
+      "contenu": "18 arts : les 6 d'origine et 12 nouveaux.",
+      "note": "Connu par la préface du Muyedobotongji."
+    },
+    {
+      "id": "muyedobotongji",
+      "hanja": "武藝圖譜通志",
+      "hangeul": "무예도보통지",
+      "roman": "Muyedobotongji",
+      "annee": "1790",
+      "compilateur": "Yi Deok-mu, Bak Je-ga, Baek Dong-su, sur ordre du roi Jeongjo",
+      "contenu": "24 arts en 4 volumes illustrés, avec une version en coréen (諺解). Sabres : 雙手刀, 銳刀, 倭劒, 交戰, 提督劒, 本國劒, 雙劒, à cheval…",
+      "note": "Inscrit en 2016 au registre Asie-Pacifique de Mémoire du monde (exemplaire de Pyongyang). Des écoles modernes de sabre coréen s'en réclament ; cette filiation est discutée par des historiens."
+    }
+  ],
+  "formes": [
+    {
+      "id": "ssangsudo",
+      "hanja": "雙手刀",
+      "hangeul": "쌍수도",
+      "roman": "ssangsudo",
+      "fr": "Sabre à deux mains",
+      "ouvrage": "muyedobotongji",
+      "volume": 2,
+      "ancien_nom": "長刀 (jangdo) dans le Muyejebo de 1598",
+      "description": "Appelé à l'origine 長刀, « long sabre », puis 雙手刀 parce qu'il se manie à deux mains. Selon Qi Jiguang (cité en 1790) : lame de 5 cheok, garde de cuivre d'un cheok, poignée de 1,5 cheok, 6,5 cheok en tout pour 2 geun 8 ryang ; arme apparue en Chine avec les raids des pirates japonais. En 1790, l'armée ne l'utilise plus : on s'exerce à cette forme avec le sabre de ceinture (腰刀), seul le nom est resté.",
+      "schema": "res://assets/manuels/ssangsudo_zongdo.png",
+      "postures": [
+        {
+          "id": "gyeonjeok_chulgeom",
+          "ordre": 1,
+          "hanja": "見賊出劒勢",
+          "hangeul": "견적출검세",
+          "roman": "gyeonjeok chulgeom se",
+          "fr": "Voir l'adversaire et dégainer",
+          "gravure": "res://assets/manuels/ssangsudo_01.png",
+          "verified": false
+        },
+        {
+          "id": "jigeom_daejeok",
+          "ordre": 2,
+          "hanja": "持劒對賊勢",
+          "hangeul": "지검대적세",
+          "roman": "jigeom daejeok se",
+          "fr": "Sabre en main face à l'adversaire",
+          "gravure": "res://assets/manuels/ssangsudo_02.png",
+          "verified": false
+        },
+        {
+          "id": "hyangjwa_bangjeok",
+          "ordre": 3,
+          "hanja": "向左防賊勢",
+          "hangeul": "향좌방적세",
+          "roman": "hyangjwa bangjeok se",
+          "fr": "Parer vers la gauche",
+          "gravure": "res://assets/manuels/ssangsudo_03.png",
+          "verified": false
+        },
+        {
+          "id": "hyangu_bangjeok",
+          "ordre": 4,
+          "hanja": "向右防賊勢",
+          "hangeul": "향우방적세",
+          "roman": "hyangu bangjeok se",
+          "fr": "Parer vers la droite",
+          "gravure": "res://assets/manuels/ssangsudo_04.png",
+          "verified": false
+        },
+        {
+          "id": "hyangsang_bangjeok",
+          "ordre": 5,
+          "hanja": "向上防賊勢",
+          "hangeul": "향상방적세",
+          "roman": "hyangsang bangjeok se",
+          "fr": "Parer vers le haut",
+          "gravure": "res://assets/manuels/ssangsudo_05.png",
+          "verified": false
+        },
+        {
+          "id": "hyangjeon_gyeokjeok",
+          "ordre": 6,
+          "hanja": "向前擊賊勢",
+          "hangeul": "향전격적세",
+          "roman": "hyangjeon gyeokjeok se",
+          "fr": "Frapper vers l'avant",
+          "gravure": "res://assets/manuels/ssangsudo_06.png",
+          "verified": false
+        },
+        {
+          "id": "chotoe_bangjeok",
+          "ordre": 7,
+          "hanja": "初退防賊勢",
+          "hangeul": "초퇴방적세",
+          "roman": "chotoe bangjeok se",
+          "fr": "Premier repli en parant",
+          "gravure": "res://assets/manuels/ssangsudo_07.png",
+          "verified": false
+        },
+        {
+          "id": "jinjeon_saljeok",
+          "ordre": 8,
+          "hanja": "進前殺賊勢",
+          "hangeul": "진전살적세",
+          "roman": "jinjeon saljeok se",
+          "fr": "Avancer et abattre l'adversaire",
+          "gravure": "res://assets/manuels/ssangsudo_08.png",
+          "verified": false
+        },
+        {
+          "id": "jigeom_jinjwa",
+          "ordre": 9,
+          "hanja": "持劒進坐勢",
+          "hangeul": "지검진좌세",
+          "roman": "jigeom jinjwa se",
+          "fr": "Avancer et poser un genou, sabre en main",
+          "gravure": "res://assets/manuels/ssangsudo_09.png",
+          "verified": false
+        },
+        {
+          "id": "sikgeom_sajeok",
+          "ordre": 10,
+          "hanja": "拭劒伺賊勢",
+          "hangeul": "식검사적세",
+          "roman": "sikgeom sajeok se",
+          "fr": "Essuyer la lame en guettant l'adversaire",
+          "gravure": "res://assets/manuels/ssangsudo_10.png",
+          "verified": false
+        },
+        {
+          "id": "seomgeom_toejwa",
+          "ordre": 11,
+          "hanja": "閃劒退坐勢",
+          "hangeul": "섬검퇴좌세",
+          "roman": "seomgeom toejwa se",
+          "fr": "Esquiver et reculer en s'abaissant",
+          "gravure": "res://assets/manuels/ssangsudo_11.png",
+          "verified": false
+        },
+        {
+          "id": "hwigeom_hyangjeok",
+          "ordre": 12,
+          "hanja": "揮劒向賊勢",
+          "hangeul": "휘검향적세",
+          "roman": "hwigeom hyangjeok se",
+          "fr": "Faire tournoyer le sabre vers l'adversaire",
+          "gravure": "res://assets/manuels/ssangsudo_12.png",
+          "verified": false
+        },
+        {
+          "id": "jaetoe_bangjeok",
+          "ordre": 13,
+          "hanja": "再退防賊勢",
+          "hangeul": "재퇴방적세",
+          "roman": "jaetoe bangjeok se",
+          "fr": "Deuxième repli en parant",
+          "gravure": "res://assets/manuels/ssangsudo_13.png",
+          "verified": false
+        },
+        {
+          "id": "samtoe_bangjeok",
+          "ordre": 14,
+          "hanja": "三退防賊勢",
+          "hangeul": "삼퇴방적세",
+          "roman": "samtoe bangjeok se",
+          "fr": "Troisième repli en parant",
+          "gravure": "res://assets/manuels/ssangsudo_14.png",
+          "verified": false
+        },
+        {
+          "id": "janggeom_goyong",
+          "ordre": 15,
+          "hanja": "藏劒賈勇勢",
+          "hangeul": "장검고용세",
+          "roman": "janggeom goyong se",
+          "fr": "Cacher le sabre et montrer son courage",
+          "gravure": "res://assets/manuels/ssangsudo_15.png",
+          "verified": false
+        }
+      ],
+      "sequence": [
+        {
+          "n": 1,
+          "hanja": "負劒正立以左手持刀柄旋作見賊出劒勢",
+          "fr": "Le sabre porté sur l'épaule, debout droit ; saisir la poignée de la main gauche et pivoter : 見賊出劒勢.",
+          "postures": [
+            "gyeonjeok_chulgeom"
+          ]
+        },
+        {
+          "n": 2,
+          "hanja": "進一步以劒從頭上一揮作持劒對賊勢",
+          "fr": "Un pas en avant ; faire tourner le sabre une fois au-dessus de la tête : 持劒對賊勢.",
+          "postures": [
+            "jigeom_daejeok"
+          ]
+        },
+        {
+          "n": 3,
+          "hanja": "進一足作向左防賊勢又進一足作向右防賊勢",
+          "fr": "Avancer un pied : 向左防賊勢 ; encore un pied : 向右防賊勢.",
+          "postures": [
+            "hyangjwa_bangjeok",
+            "hyangu_bangjeok"
+          ]
+        },
+        {
+          "n": 4,
+          "hanja": "轉身跳進一步作向上防賊勢",
+          "fr": "Se retourner, bondir d'un pas en avant : 向上防賊勢.",
+          "postures": [
+            "hyangsang_bangjeok"
+          ]
+        },
+        {
+          "n": 5,
+          "hanja": "回身進一足作向前擊賊勢一擊",
+          "fr": "Revenir face à l'avant, avancer un pied : 向前擊賊勢, une frappe.",
+          "postures": [
+            "hyangjeon_gyeokjeok"
+          ]
+        },
+        {
+          "n": 6,
+          "hanja": "又進一步以向前擊賊勢向左一擊",
+          "fr": "Encore un pas : 向前擊賊勢, une frappe vers la gauche.",
+          "postures": [
+            "hyangjeon_gyeokjeok"
+          ]
+        },
+        {
+          "n": 7,
+          "hanja": "又進一步以向前擊賊勢向右一擊",
+          "fr": "Encore un pas : 向前擊賊勢, une frappe vers la droite.",
+          "postures": [
+            "hyangjeon_gyeokjeok"
+          ]
+        },
+        {
+          "n": 8,
+          "hanja": "轉身作初退防賊勢退至原地",
+          "fr": "Se retourner : 初退防賊勢, reculer jusqu'au point de départ.",
+          "postures": [
+            "chotoe_bangjeok"
+          ]
+        },
+        {
+          "n": 9,
+          "hanja": "回身進一步爲進前殺賊勢一擊",
+          "fr": "Revenir face à l'avant, un pas : 進前殺賊勢, une frappe.",
+          "postures": [
+            "jinjeon_saljeok"
+          ]
+        },
+        {
+          "n": 10,
+          "hanja": "仍轉身作持劒進坐勢卽作拭劒伺賊勢",
+          "fr": "Puis se retourner : 持劒進坐勢, aussitôt 拭劒伺賊勢.",
+          "postures": [
+            "jigeom_jinjwa",
+            "sikgeom_sajeok"
+          ]
+        },
+        {
+          "n": 11,
+          "hanja": "還退一步作閃劒退坐勢起立更進一足以進前殺賊勢一擊",
+          "fr": "Reculer d'un pas : 閃劒退坐勢 ; se relever, avancer un pied : 進前殺賊勢, une frappe.",
+          "postures": [
+            "seomgeom_toejwa",
+            "jinjeon_saljeok"
+          ]
+        },
+        {
+          "n": 12,
+          "hanja": "又進一足爲向上防賊勢",
+          "fr": "Encore un pied : 向上防賊勢.",
+          "postures": [
+            "hyangsang_bangjeok"
+          ]
+        },
+        {
+          "n": 13,
+          "hanja": "卽進一足爲進前殺賊勢一擊",
+          "fr": "Aussitôt un pied : 進前殺賊勢, une frappe.",
+          "postures": [
+            "jinjeon_saljeok"
+          ]
+        },
+        {
+          "n": 14,
+          "hanja": "仍作揮劒向賊勢連進三步更進一足以進前殺賊勢一擊",
+          "fr": "Puis 揮劒向賊勢 en enchaînant trois pas ; un pied de plus : 進前殺賊勢, une frappe.",
+          "postures": [
+            "hwigeom_hyangjeok",
+            "jinjeon_saljeok"
+          ]
+        },
+        {
+          "n": 15,
+          "hanja": "又進一足爲向上防賊勢進一足以進前殺賊勢一擊",
+          "fr": "Un pied : 向上防賊勢 ; un pied : 進前殺賊勢, une frappe.",
+          "postures": [
+            "hyangsang_bangjeok",
+            "jinjeon_saljeok"
+          ]
+        },
+        {
+          "n": 16,
+          "hanja": "又進一步一刺",
+          "fr": "Encore un pas : une estocade.",
+          "postures": []
+        },
+        {
+          "n": 17,
+          "hanja": "轉身以刀三揮退作再退防賊勢退至原地",
+          "fr": "Se retourner, balayer trois fois avec le sabre en reculant : 再退防賊勢, jusqu'au point de départ.",
+          "postures": [
+            "jaetoe_bangjeok"
+          ]
+        },
+        {
+          "n": 18,
+          "hanja": "回身進一足爲向上防賊勢",
+          "fr": "Revenir face à l'avant, un pied : 向上防賊勢.",
+          "postures": [
+            "hyangsang_bangjeok"
+          ]
+        },
+        {
+          "n": 19,
+          "hanja": "又進一足爲向前擊賊勢一擊",
+          "fr": "Un pied : 向前擊賊勢, une frappe.",
+          "postures": [
+            "hyangjeon_gyeokjeok"
+          ]
+        },
+        {
+          "n": 20,
+          "hanja": "轉身爲持劒進坐勢爲拭劒伺賊勢",
+          "fr": "Se retourner : 持劒進坐勢, puis 拭劒伺賊勢.",
+          "postures": [
+            "jigeom_jinjwa",
+            "sikgeom_sajeok"
+          ]
+        },
+        {
+          "n": 21,
+          "hanja": "回身進一足以左手揮劒向前",
+          "fr": "Revenir face à l'avant en avançant un pied, faire tourner le sabre de la main gauche vers l'avant.",
+          "postures": []
+        },
+        {
+          "n": 22,
+          "hanja": "以右手更把爲向左防賊勢進一足爲向右防賊勢",
+          "fr": "Le reprendre de la main droite : 向左防賊勢 ; un pied : 向右防賊勢.",
+          "postures": [
+            "hyangjwa_bangjeok",
+            "hyangu_bangjeok"
+          ]
+        },
+        {
+          "n": 23,
+          "hanja": "轉身進一步爲向上防賊勢",
+          "fr": "Se retourner, un pas : 向上防賊勢.",
+          "postures": [
+            "hyangsang_bangjeok"
+          ]
+        },
+        {
+          "n": 24,
+          "hanja": "回身進一步爲向前擊賊勢一擊",
+          "fr": "Revenir face à l'avant, un pas : 向前擊賊勢, une frappe.",
+          "postures": [
+            "hyangjeon_gyeokjeok"
+          ]
+        },
+        {
+          "n": 25,
+          "hanja": "又進一步以向前擊賊勢向左一擊",
+          "fr": "Encore un pas : la même frappe vers la gauche.",
+          "postures": [
+            "hyangjeon_gyeokjeok"
+          ]
+        },
+        {
+          "n": 26,
+          "hanja": "又進一步以向前擊賊勢向右一擊",
+          "fr": "Encore un pas : la même frappe vers la droite.",
+          "postures": [
+            "hyangjeon_gyeokjeok"
+          ]
+        },
+        {
+          "n": 27,
+          "hanja": "轉身作三退防賊勢退至原地",
+          "fr": "Se retourner : 三退防賊勢, jusqu'au point de départ.",
+          "postures": [
+            "samtoe_bangjeok"
+          ]
+        },
+        {
+          "n": 28,
+          "hanja": "回身進一足以向前擊賊勢一擊又進一步一擊",
+          "fr": "Revenir face à l'avant, un pied : 向前擊賊勢, une frappe ; un pas, une frappe.",
+          "postures": [
+            "hyangjeon_gyeokjeok"
+          ]
+        },
+        {
+          "n": 29,
+          "hanja": "轉身爲持劒進坐勢爲拭劒伺賊勢",
+          "fr": "Se retourner : 持劒進坐勢, puis 拭劒伺賊勢.",
+          "postures": [
+            "jigeom_jinjwa",
+            "sikgeom_sajeok"
+          ]
+        },
+        {
+          "n": 30,
+          "hanja": "回身作藏劒賈勇勢畢",
+          "fr": "Revenir face à l'avant : 藏劒賈勇勢, et terminer.",
+          "postures": [
+            "janggeom_goyong"
+          ]
+        }
+      ],
+      "verified": false
+    }
+  ],
+  "liens": [
+    {
+      "posture": "jocheon_se",
+      "forme": "본국검 本國劒 (Muyedobotongji, vol. 3)",
+      "hanja": "朝天勢",
+      "texte": "Même nom. En 1790 : « le sabre levé haut des deux mains, au niveau du front »."
+    },
+    {
+      "posture": "geumgye_se",
+      "forme": "본국검 本國劒 (Muyedobotongji, vol. 3)",
+      "hanja": "金雞獨立勢",
+      "texte": "Même début de nom (금계독립). En 1790 : jambe gauche levée, sabre levé, regard vers l'arrière puis vers l'avant."
+    }
+  ]
+}

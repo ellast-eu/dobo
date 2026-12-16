@@ -1,0 +1,25 @@
+# Godot 4
+.godot/
+*.import.tmp
+export_presets.cfg.bak
+/android/build/
+# Exports
+/build/
+*.apk
+*.aab
+*.idsig
+# Secrets de signature — ne jamais versionner
+*.keystore
+*.jks
+keystore.properties
+
+# Modèle de voix (tools/fetch_voice.sh)
+/.voice/
+
+# Clé de TEST publique (mot de passe dans le README) : versionnée exprès
+!android/cle-test.p12
+# Clé personnelle : jamais dans le dépôt (tools/creer_cle_android.sh)
+/android/cle-android.p12
+
+# Clé personnelle encodée pour GitHub (à supprimer après usage)
+/android/*.b64.txt

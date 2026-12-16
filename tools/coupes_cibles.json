@@ -1,0 +1,55 @@
+{
+  "_note": "Cibles de calage des coupes (outil tools/cut_lab.gd). Pour chaque étape : position du poing droit (main, en mètres, relative au point « ref » : tete, epaule ou bassin ; x = droite, y = haut, z = arrière), direction de la lame (lame), sens du tranchant (tranchant), rotations supplémentaires du buste (bones, degrés), durée du trajet depuis l'étape précédente (duree, s à 1×). Entre deux étapes, l'outil ajoute des pas intermédiaires (15° de lame au plus) recalculés par cinématique inverse : la lame tourne par le plus court chemin, d'où les étapes « passage » qui imposent le bon côté (au-dessus de la tête, par la droite…). Chaque trajet doit rester sous 180°. Les jambes restent celles de la posture de base. Estimations à vérifier en cours.",
+  "base": "kima_se",
+  "coupes": {
+    "jeongmyeon_begi": {
+      "etapes": [
+        {"nom": "Départ", "posture": "kima_se"},
+        {"nom": "Lever", "passage": true, "ref": "tete", "main": [0, 0.02, -0.36], "lame": [0, 0.97, -0.26], "tranchant": [0, 0, -1], "duree": 0.4},
+        {"nom": "Au-dessus", "passage": true, "ref": "tete", "main": [0, 0.34, -0.16], "lame": [0, 0.3, 0.95], "tranchant": [0, 1, 0], "duree": 0.3},
+        {"nom": "Armé", "ref": "tete", "main": [0, 0.29, 0.03], "lame": [0, -0.75, 0.66], "tranchant": [0, 1, 0], "duree": 0.3},
+        {"nom": "Haut", "passage": true, "ref": "tete", "main": [0, 0.3, -0.2], "lame": [0, 1, 0.05], "tranchant": [0, 0, -1], "duree": 0.12},
+        {"nom": "Passage", "passage": true, "ref": "tete", "main": [0, 0.1, -0.38], "lame": [0, 0.55, -0.83], "tranchant": [0, -1, -1], "duree": 0.08},
+        {"nom": "Coupe", "ref": "bassin", "main": [0, 0.24, -0.5], "lame": [0, -0.26, -0.97], "tranchant": [0, -1, 0], "duree": 0.14}
+      ]
+    },
+    "hoengdan_begi": {
+      "etapes": [
+        {"nom": "Départ", "posture": "kima_se"},
+        {"nom": "Lever", "passage": true, "ref": "epaule", "main": [0.3, 0.04, -0.3], "lame": [0.75, 0.5, -0.43], "tranchant": [-1, 0, 0], "bones": {"chest": [0, -15, 0]}, "duree": 0.4},
+        {"nom": "Armé", "ref": "epaule", "main": [0.32, -0.02, -0.12], "lame": [0.55, 0.05, 0.83], "tranchant": [-1, 0, 0], "bones": {"chest": [0, -28, 0]}, "duree": 0.4},
+        {"nom": "Côté", "passage": true, "ref": "epaule", "main": [0.3, -0.03, -0.38], "lame": [1, 0, -0.1], "tranchant": [0, 0, -1], "bones": {"chest": [0, -15, 0]}, "duree": 0.1},
+        {"nom": "Passage", "passage": true, "ref": "epaule", "main": [0.05, -0.04, -0.5], "lame": [0.2, 0, -1], "tranchant": [-1, 0, 0], "duree": 0.1},
+        {"nom": "Coupe", "ref": "epaule", "main": [-0.28, -0.06, -0.38], "lame": [-0.75, 0, -0.66], "tranchant": [-1, 0, 0], "bones": {"chest": [0, 22, 0]}, "duree": 0.14}
+      ]
+    },
+    "saseon_begi": {
+      "etapes": [
+        {"nom": "Départ", "posture": "kima_se"},
+        {"nom": "Lever", "passage": true, "ref": "tete", "main": [0.1, 0.05, -0.3], "lame": [0.25, 0.95, -0.15], "tranchant": [0, 0, -1], "bones": {"chest": [0, -6, 0]}, "duree": 0.4},
+        {"nom": "Armé", "ref": "tete", "main": [0.16, 0.2, -0.04], "lame": [0.45, -0.6, 0.66], "tranchant": [-1, 1, 0], "bones": {"chest": [0, -12, 0]}, "duree": 0.5},
+        {"nom": "Haut", "passage": true, "ref": "tete", "main": [0.12, 0.18, -0.2], "lame": [0.35, 0.93, 0.1], "tranchant": [-1, 0, -1], "bones": {"chest": [0, -8, 0]}, "duree": 0.12},
+        {"nom": "Passage", "passage": true, "ref": "epaule", "main": [0.02, 0.02, -0.48], "lame": [-0.45, 0.45, -0.77], "tranchant": [-1, -1, 0], "duree": 0.1},
+        {"nom": "Coupe", "ref": "bassin", "main": [-0.2, 0.22, -0.42], "lame": [-0.5, -0.4, -0.77], "tranchant": [-1, -1, 0], "bones": {"chest": [0, 15, 0]}, "duree": 0.14}
+      ]
+    },
+    "ollyeo_begi": {
+      "etapes": [
+        {"nom": "Départ", "posture": "kima_se"},
+        {"nom": "Baisser", "passage": true, "ref": "bassin", "main": [-0.15, 0.2, -0.45], "lame": [-0.45, -0.55, -0.7], "tranchant": [0, -1, 0], "bones": {"chest": [0, 10, 0]}, "duree": 0.4},
+        {"nom": "Armé", "ref": "bassin", "main": [-0.32, 0.15, -0.22], "lame": [-0.65, -0.45, 0.6], "tranchant": [0, -1, 0], "bones": {"chest": [0, 18, 0]}, "duree": 0.4},
+        {"nom": "Côté", "passage": true, "ref": "bassin", "main": [-0.25, 0.2, -0.42], "lame": [-0.85, -0.35, -0.4], "tranchant": [1, 0, -1], "bones": {"chest": [0, 10, 0]}, "duree": 0.1},
+        {"nom": "Passage", "passage": true, "ref": "bassin", "main": [0, 0.32, -0.5], "lame": [0.25, -0.35, -0.9], "tranchant": [1, 1, 0], "duree": 0.1},
+        {"nom": "Coupe", "ref": "epaule", "main": [0.2, 0.08, -0.42], "lame": [0.5, 0.55, -0.67], "tranchant": [1, 1, 0], "bones": {"chest": [0, -15, 0]}, "duree": 0.14}
+      ]
+    },
+    "naeryeo_begi": {
+      "etapes": [
+        {"nom": "Départ", "posture": "kima_se"},
+        {"nom": "Armé", "ref": "epaule", "main": [0.22, 0.02, -0.18], "lame": [0.05, 1, 0.1], "tranchant": [0, 0, -1], "duree": 0.8},
+        {"nom": "Passage", "passage": true, "ref": "epaule", "main": [0.16, 0.02, -0.38], "lame": [0, 0.5, -0.87], "tranchant": [0, -1, -1], "duree": 0.1},
+        {"nom": "Coupe", "ref": "bassin", "main": [0.1, 0.25, -0.48], "lame": [-0.1, -0.35, -0.93], "tranchant": [0, -1, 0], "duree": 0.15}
+      ]
+    }
+  }
+}

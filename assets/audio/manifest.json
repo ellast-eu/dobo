@@ -97,6 +97,22 @@
    "normal": "res://assets/audio/ko/6f2b8f4e063b.normal.ogg",
    "lent": "res://assets/audio/ko/6f2b8f4e063b.lent.ogg"
   },
+  "좌우 베기": {
+   "normal": "res://assets/audio/ko/718359d7b1a4.normal.ogg",
+   "lent": "res://assets/audio/ko/718359d7b1a4.lent.ogg"
+  },
+  "삼단 베기": {
+   "normal": "res://assets/audio/ko/0a80045e241c.normal.ogg",
+   "lent": "res://assets/audio/ko/0a80045e241c.lent.ogg"
+  },
+  "광자 베기": {
+   "normal": "res://assets/audio/ko/b8938ea55353.normal.ogg",
+   "lent": "res://assets/audio/ko/b8938ea55353.lent.ogg"
+  },
+  "이어 베기": {
+   "normal": "res://assets/audio/ko/37dcb1552782.normal.ogg",
+   "lent": "res://assets/audio/ko/37dcb1552782.lent.ogg"
+  },
   "찌르기": {
    "normal": "res://assets/audio/ko/363fab934c14.normal.ogg",
    "lent": "res://assets/audio/ko/363fab934c14.lent.ogg"

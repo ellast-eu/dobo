@@ -26,10 +26,14 @@
     { "id": "cmd_dobok",     "cat": "commandes", "hangeul": "뒤로 돌아 도복 정리", "roman": "Duirodora dobok jeong-ni", "fr": "Se retourner et rajuster son dobok", "grade_min": "blanche", "verified": false },
 
     { "id": "coupe_jeongmyeon","cat": "coupes", "hangeul": "정면 베기", "roman": "Jeong-myun begi", "fr": "Coupe droite (frontale)", "grade_min": "blanche", "verified": false },
-    { "id": "coupe_hoengdan",  "cat": "coupes", "hangeul": "횡단 베기", "roman": "Hweng-dan begi",  "fr": "Coupe horizontale", "grade_min": "jaune", "verified": false },
+    { "id": "coupe_hoengdan",  "cat": "coupes", "hangeul": "횡단 베기", "roman": "Hweng-dan begi",  "fr": "Coupe horizontale", "grade_min": "blanche", "verified": false },
     { "id": "coupe_saseon",    "cat": "coupes", "hangeul": "사선 베기", "roman": "Sa-seon begi",    "fr": "Coupe diagonale", "grade_min": "jaune", "verified": false },
     { "id": "coupe_ollyeo",    "cat": "coupes", "hangeul": "올려 베기", "roman": "Ollyeo begi",     "fr": "Coupe montante", "grade_min": "jaune", "verified": false },
     { "id": "coupe_naeryeo",   "cat": "coupes", "hangeul": "내려 베기", "roman": "Nae-ryeo begi",   "fr": "Coupe descendante", "grade_min": "jaune", "verified": false },
+    { "id": "coupe_jwau", "cat": "coupes", "hangeul": "좌우 베기", "roman": "Jwa-woo begi", "fr": "Coupes gauche et droite", "grade_min": "blanche", "verified": false, "todo": "Nom et romanisation hors source EUHGA (haidonggumdo.nz, cafés Daum coréens) : à faire valider en cours." },
+    { "id": "coupe_samdan", "cat": "coupes", "hangeul": "삼단 베기", "roman": "Sam-dan begi", "fr": "Coupe en trois temps (frontale, gauche, droite)", "grade_min": "blanche", "verified": false, "todo": "Nom et romanisation hors source EUHGA (haidonggumdo.nz, cafés Daum coréens) : à faire valider en cours." },
+    { "id": "coupe_gwangja", "cat": "coupes", "hangeul": "광자 베기", "roman": "Gwang-ja begi", "fr": "Coupe du caractère 光", "grade_min": "blanche", "verified": false, "todo": "Nom et romanisation hors source EUHGA (haidonggumdo.nz, cafés Daum coréens) : à faire valider en cours." },
+    { "id": "coupe_ieo", "cat": "coupes", "hangeul": "이어 베기", "roman": "I-eo begi", "fr": "Coupes enchaînées en se déplaçant", "grade_min": "blanche", "verified": false, "todo": "Nom et romanisation hors source EUHGA (haidonggumdo.nz, cafés Daum coréens) : à faire valider en cours." },
     { "id": "tech_jjireugi",   "cat": "coupes", "hangeul": "찌르기",   "roman": "Jji-reu-gi",      "fr": "Estoc", "grade_min": "jaune", "verified": false },
     { "id": "tech_makgi",      "cat": "coupes", "hangeul": "막기",     "roman": "Mak-gi",          "fr": "Blocage", "grade_min": "jaune", "verified": false },
 

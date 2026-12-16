@@ -89,11 +89,16 @@ func _ready() -> void:
 	v.add_child(_row("Nombres", DrillKit.chip_row([[10, "1 à 10"], [20, "1 à 20 (à vérifier)"]],
 		int(Settings.get_value("numbers_max")),
 		func(n): Settings.set_value("numbers_max", n))))
-	var looks := []
+	# Apparence en 3D : une vignette par personnage, pas de libellé.
+	var looks := UiKit.flow()
+	var looks_group := ButtonGroup.new()
 	for id in Mannequin.SKINS:
-		looks.append([id, Mannequin.SKINS[id]])
-	v.add_child(_row("Combattant 3D", DrillKit.chip_row(looks, str(Settings.get_value("combattant")),
-		func(id): Settings.set_value("combattant", id))))
+		var b := UiKit.image_chip(Mannequin.skin_thumbnail(id), looks_group)
+		b.name = "look_" + id
+		b.button_pressed = id == str(Settings.get_value("combattant"))
+		b.pressed.connect(func(): Settings.set_value("combattant", id))
+		looks.add_child(b)
+	v.add_child(_row("Combattant 3D", looks))
 
 	# Réinitialisation en deux appuis (pas de boîte de dialogue modale).
 	_reset_btn = UiKit.button("Réinitialiser ma progression", 20, 56)

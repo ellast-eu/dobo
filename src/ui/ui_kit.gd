@@ -298,6 +298,20 @@ static func chip(text: String, group: ButtonGroup = null) -> Button:
 	return b
 
 
+## Choix par l'image : bouton carré à bascule, une vignette, sans texte.
+static func image_chip(tex: Texture2D, group: ButtonGroup = null, side := 112) -> Button:
+	var b := button("", 20, side)
+	b.toggle_mode = true
+	b.button_group = group
+	b.custom_minimum_size = Vector2(side, side)
+	b.icon = tex
+	b.expand_icon = true
+	b.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	b.vertical_icon_alignment = VERTICAL_ALIGNMENT_CENTER
+	b.add_theme_constant_override("icon_max_width", side - 12)
+	return b
+
+
 ## Mentions affichées à l'accueil, dans les Réglages et sur les écrans 3D.
 const DISCLAIMER_AFFILIATION := "Application personnelle et indépendante, non affiliée à une fédération ni à une association d'arts martiaux, qui ne l'ont ni éditée ni validée. Elle aide à réviser et ne remplace pas l'enseignement du dojang."
 const DISCLAIMER_SAFETY := "Sécurité : ces poses et mouvements sont des repères de révision, pas un cours. Ne t'entraîne que sous la conduite de ton enseignant, avec un sabre d'entraînement, dans un espace dégagé et après échauffement."

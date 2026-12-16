@@ -70,7 +70,7 @@ Le hangeul à apprendre reste en Noto Sans KR, pour la lisibilité. Les trois po
 
 ![Pratiquante](docs/screenshots/pratiquante_combattante.png)
 
-Réglages › **Combattant 3D** remplace le mannequin de blocs par l'une des quatre pratiquantes en dobok noir : **Élève**, **Confirmée**, **Experte** ou **Combattante**. La ceinture garde la couleur du grade.
+Réglages › **Combattant 3D** remplace le mannequin de blocs par l'une des quatre pratiquantes en dobok noir. Le choix se fait **par l'image** : une vignette par personnage, sans libellé (`assets/pratiquantes/vignette_<id>.png`, rendues par `tools/vignettes.gd` avec le moteur de l'appli). La ceinture garde la couleur du grade.
 
 - **Squelette calqué sur les pivots du mannequin.** Chaque modèle a un os par pivot, avec les mêmes noms (`upper_arm_R`, `shin_L`…). Les pivots prennent les mensurations du modèle, puis pilotent ses os à chaque image. Les poses, les coupes, la main gauche automatique, le recalage au sol et les repères restent donc les mêmes, quel que soit le personnage.
 - **Membres redressés au chargement.** Les modèles sont exportés bras écartés ; le passage à la pose de repos du mannequin (bras le long du corps) est calculé une fois, dans `Mannequin._load_skin()`.

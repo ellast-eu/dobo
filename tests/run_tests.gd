@@ -459,6 +459,8 @@ func test_pratiquantes() -> void:
 	check(settings.DEFAULTS.combattant == "mannequin", "apparence par défaut : le mannequin")
 	check(M.SKINS.has("mannequin") and M.SKINS.size() == 5, "5 apparences proposées")
 	for id in M.SKINS:
+		check(M.skin_thumbnail(id) != null, "%s : vignette présente" % id)
+	for id in M.SKINS:
 		if id == "mannequin":
 			continue
 		check(ResourceLoader.exists("res://assets/pratiquantes/%s.glb" % id), "%s : modèle présent" % id)

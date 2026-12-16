@@ -87,13 +87,13 @@ def main():
     sp = hanji((900, 900)).convert("RGBA")
     d = ImageDraw.Draw(sp)
     brush = ImageFont.truetype(str(FONTS / "NanumBrush-subset.ttf"), 210)
-    d.text((420, 380), "Dobo", font=brush, fill=IVORY + (255,), anchor="mm")
+    d.text((420, 380), "무예도보", font=brush, fill=IVORY + (255,), anchor="mm")
     sl = seal(104, "圖譜")
     sp.alpha_composite(sl, (700, 300))
     stroke_y = 500
     d.line([(250, stroke_y), (650, stroke_y)], fill=RED + (255,), width=6)
     serif = ImageFont.truetype(str(FONTS / "GowunBatang-Regular-subset.ttf"), 40)
-    d.text((450, 580), "Carnet de révision de sabre coréen", font=serif, fill=GOLD + (255,), anchor="mm")
+    d.text((450, 580), "Dobo · carnet de révision de sabre coréen", font=serif, fill=GOLD + (255,), anchor="mm")
     sp.convert("RGB").save(OUT / "splash.png")
     print("ok :", ", ".join(p.name for p in sorted(OUT.glob("*.png"))))
 

@@ -61,7 +61,7 @@ Le hangeul à apprendre reste en Noto Sans KR, pour la lisibilité. Les trois po
 - **Mannequin articulé** construit en code. C'est une hiérarchie de pivots (bassin → cuisse → tibia → pied…), le principe du personnage de Règles vitales. Le mokgeom est attaché à la main droite.
 - **Main gauche automatique.** En prise à deux mains, elle se place sur la poignée par cinématique inverse : seule la main droite se calibre.
 - **Recalage au sol automatique.** Une pose ne décrit que des rotations.
-- **Ceinture** à la couleur du grade actuel.
+- **Ceinture** à la couleur du grade actuel ; les ceintures bicolores (rouge-bleu, rouge-noir) ont deux bandes, rouge au-dessus du bleu, noir au-dessus du rouge.
 - **Contrôles** : orbite au doigt, pincement pour zoomer, vues face / profil / dessus / 3/4, vitesse des transitions (1×, 0,5×, 0,25×).
 - **Fantôme** : superpose une autre posture en bleu translucide pour comparer.
 - **Repères** : angle de la lame par rapport à l'horizontale, empreintes des pieds, centre de gravité (point rouge) et répartition du poids entre les jambes.
@@ -215,7 +215,7 @@ L'appli est **personnelle et indépendante** : elle n'est affiliée à aucune f�
 | `postures.json` | noms EUHGA ; descriptions issues de manuels de clubs publics, à valider en cours |
 | `manuels.json` | *Muyedobotongji* (1790), vol. 2, scans de l'université de Tsukuba ; version coréenne de 1790 transcrite (akorn.bab2min.pe.kr) ; dates : Encyclopédie de la culture coréenne |
 | `coupes.json` | noms EUHGA (via le vocabulaire) ; jeong-myeon begi d'après une description publique, autres trajectoires estimées |
-| `grades.json` | couleurs : club Villemomble Haidong Gumdo (affilié France) ; sources publiques divergentes |
+| `grades.json` | ordre, couleurs et niveaux vérifiés sur la documentation d'un club (document interne, non reproduit) : 9 keup en trois niveaux — *cho* (blanche, jaune, orange), *jung* (verte, bleue, rouge-bleu), *goh* (marron, rouge, rouge-noir) — puis 1er dan |
 
 Règles de vérification :
 - `verified` (par entrée) : `true` signifie que la romanisation et le sens viennent de la source déclarée.

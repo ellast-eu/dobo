@@ -50,6 +50,103 @@
         {"nom": "Passage", "passage": true, "ref": "epaule", "main": [0.16, 0.02, -0.38], "lame": [0, 0.5, -0.87], "tranchant": [0, -1, -1], "duree": 0.1},
         {"nom": "Coupe", "ref": "bassin", "main": [0.1, 0.25, -0.48], "lame": [-0.1, -0.35, -0.93], "tranchant": [0, -1, 0], "duree": 0.15}
       ]
+    },
+    "jwau_begi": {
+      "etapes": [
+        {"nom": "Départ", "posture": "kima_se"},
+        {"nom": "Lever", "passage": true, "ref": "tete", "main": [0, 0.02, -0.36], "lame": [0, 0.97, -0.26], "tranchant": [0, 0, -1], "duree": 0.4},
+        {"nom": "Au-dessus", "passage": true, "ref": "tete", "main": [0, 0.34, -0.16], "lame": [0, 0.3, 0.95], "tranchant": [0, 1, 0], "duree": 0.3},
+        {"nom": "Armé", "ref": "tete", "main": [0, 0.29, 0.03], "lame": [0, -0.75, 0.66], "tranchant": [0, 1, 0], "duree": 0.3},
+        {"nom": "Haut", "passage": true, "ref": "tete", "main": [-0.03, 0.3, -0.2], "lame": [-0.08, 1, 0.05], "tranchant": [0, 0, -1], "duree": 0.12},
+        {"nom": "Passage", "passage": true, "ref": "tete", "main": [-0.06, 0.1, -0.38], "lame": [-0.2, 0.55, -0.81], "tranchant": [-0.2, -1, -1], "duree": 0.08},
+        {"nom": "Coupe gauche", "ref": "bassin", "main": [-0.06, 0.34, -0.48], "lame": [-0.27, -0.12, -0.96], "tranchant": [-0.27, -1, 0], "duree": 0.14},
+        {"nom": "Relever 2", "passage": true, "ref": "tete", "main": [0, 0.05, -0.36], "lame": [0, 0.97, -0.25], "tranchant": [0, 0, -1], "duree": 0.3},
+        {"nom": "Au-dessus 2", "passage": true, "ref": "tete", "main": [0, 0.34, -0.16], "lame": [0, 0.3, 0.95], "tranchant": [0, 1, 0], "duree": 0.22},
+        {"nom": "Armé 2", "ref": "tete", "main": [0, 0.29, 0.03], "lame": [0, -0.75, 0.66], "tranchant": [0, 1, 0], "duree": 0.22},
+        {"nom": "Haut 2", "passage": true, "ref": "tete", "main": [0.03, 0.3, -0.2], "lame": [0.08, 1, 0.05], "tranchant": [0, 0, -1], "duree": 0.12},
+        {"nom": "Passage 2", "passage": true, "ref": "tete", "main": [0.06, 0.1, -0.38], "lame": [0.2, 0.55, -0.81], "tranchant": [0.2, -1, -1], "duree": 0.08},
+        {"nom": "Coupe droite", "ref": "bassin", "main": [0.06, 0.34, -0.48], "lame": [0.27, -0.12, -0.96], "tranchant": [0.27, -1, 0], "duree": 0.14}
+      ]
+    },
+    "samdan_begi": {
+      "etapes": [
+        {"nom": "Départ", "posture": "kima_se"},
+        {"nom": "Lever", "passage": true, "ref": "tete", "main": [0, 0.02, -0.36], "lame": [0, 0.97, -0.26], "tranchant": [0, 0, -1], "duree": 0.4},
+        {"nom": "Au-dessus", "passage": true, "ref": "tete", "main": [0, 0.34, -0.16], "lame": [0, 0.3, 0.95], "tranchant": [0, 1, 0], "duree": 0.3},
+        {"nom": "Armé", "ref": "tete", "main": [0, 0.29, 0.03], "lame": [0, -0.75, 0.66], "tranchant": [0, 1, 0], "duree": 0.3},
+        {"nom": "Haut", "passage": true, "ref": "tete", "main": [0, 0.3, -0.2], "lame": [0, 1, 0.05], "tranchant": [0, 0, -1], "duree": 0.12},
+        {"nom": "Passage", "passage": true, "ref": "tete", "main": [0, 0.1, -0.38], "lame": [0, 0.55, -0.83], "tranchant": [0, -1, -1], "duree": 0.08},
+        {"nom": "Coupe frontale", "ref": "bassin", "main": [0, 0.24, -0.5], "lame": [0, -0.26, -0.97], "tranchant": [0, -1, 0], "duree": 0.14},
+        {"nom": "Relever 2", "passage": true, "ref": "tete", "main": [0, 0.05, -0.36], "lame": [0, 0.97, -0.25], "tranchant": [0, 0, -1], "duree": 0.3},
+        {"nom": "Au-dessus 2", "passage": true, "ref": "tete", "main": [0, 0.34, -0.16], "lame": [0, 0.3, 0.95], "tranchant": [0, 1, 0], "duree": 0.22},
+        {"nom": "Armé 2", "ref": "tete", "main": [0, 0.29, 0.03], "lame": [0, -0.75, 0.66], "tranchant": [0, 1, 0], "duree": 0.22},
+        {"nom": "Haut 2", "passage": true, "ref": "tete", "main": [-0.03, 0.3, -0.2], "lame": [-0.08, 1, 0.05], "tranchant": [0, 0, -1], "duree": 0.12},
+        {"nom": "Passage 2", "passage": true, "ref": "tete", "main": [-0.06, 0.1, -0.38], "lame": [-0.2, 0.55, -0.81], "tranchant": [-0.2, -1, -1], "duree": 0.08},
+        {"nom": "Coupe gauche", "ref": "bassin", "main": [-0.06, 0.34, -0.48], "lame": [-0.27, -0.12, -0.96], "tranchant": [-0.27, -1, 0], "duree": 0.14},
+        {"nom": "Relever 3", "passage": true, "ref": "tete", "main": [0, 0.05, -0.36], "lame": [0, 0.97, -0.25], "tranchant": [0, 0, -1], "duree": 0.3},
+        {"nom": "Au-dessus 3", "passage": true, "ref": "tete", "main": [0, 0.34, -0.16], "lame": [0, 0.3, 0.95], "tranchant": [0, 1, 0], "duree": 0.22},
+        {"nom": "Armé 3", "ref": "tete", "main": [0, 0.29, 0.03], "lame": [0, -0.75, 0.66], "tranchant": [0, 1, 0], "duree": 0.22},
+        {"nom": "Haut 3", "passage": true, "ref": "tete", "main": [0.03, 0.3, -0.2], "lame": [0.08, 1, 0.05], "tranchant": [0, 0, -1], "duree": 0.12},
+        {"nom": "Passage 3", "passage": true, "ref": "tete", "main": [0.06, 0.1, -0.38], "lame": [0.2, 0.55, -0.81], "tranchant": [0.2, -1, -1], "duree": 0.08},
+        {"nom": "Coupe droite", "ref": "bassin", "main": [0.06, 0.34, -0.48], "lame": [0.27, -0.12, -0.96], "tranchant": [0.27, -1, 0], "duree": 0.14}
+      ]
+    },
+    "gwangja_begi": {
+      "etapes": [
+        {"nom": "Départ", "posture": "kima_se"},
+        {"nom": "Lever", "passage": true, "ref": "tete", "main": [0, 0.02, -0.36], "lame": [0, 0.97, -0.26], "tranchant": [0, 0, -1], "duree": 0.4},
+        {"nom": "Au-dessus", "passage": true, "ref": "tete", "main": [0, 0.34, -0.16], "lame": [0, 0.3, 0.95], "tranchant": [0, 1, 0], "duree": 0.3},
+        {"nom": "Armé", "ref": "tete", "main": [0, 0.29, 0.03], "lame": [0, -0.75, 0.66], "tranchant": [0, 1, 0], "duree": 0.3},
+        {"nom": "Haut", "passage": true, "ref": "tete", "main": [0, 0.3, -0.2], "lame": [0, 1, 0.05], "tranchant": [0, 0, -1], "duree": 0.12},
+        {"nom": "Passage", "passage": true, "ref": "tete", "main": [0, 0.1, -0.38], "lame": [0, 0.55, -0.83], "tranchant": [0, -1, -1], "duree": 0.08},
+        {"nom": "Coupe frontale", "ref": "bassin", "main": [0, 0.24, -0.5], "lame": [0, -0.26, -0.97], "tranchant": [0, -1, 0], "duree": 0.14},
+        {"nom": "Relever 2", "passage": true, "ref": "tete", "main": [0, 0.05, -0.36], "lame": [0, 0.97, -0.25], "tranchant": [0, 0, -1], "duree": 0.3},
+        {"nom": "Au-dessus 2", "passage": true, "ref": "tete", "main": [0, 0.34, -0.16], "lame": [0, 0.3, 0.95], "tranchant": [0, 1, 0], "duree": 0.22},
+        {"nom": "Armé 2", "ref": "tete", "main": [0, 0.29, 0.03], "lame": [0, -0.75, 0.66], "tranchant": [0, 1, 0], "duree": 0.22},
+        {"nom": "Haut 2", "passage": true, "ref": "tete", "main": [-0.03, 0.3, -0.2], "lame": [-0.08, 1, 0.05], "tranchant": [0, 0, -1], "duree": 0.12},
+        {"nom": "Passage 2", "passage": true, "ref": "tete", "main": [-0.06, 0.1, -0.38], "lame": [-0.2, 0.55, -0.81], "tranchant": [-0.2, -1, -1], "duree": 0.08},
+        {"nom": "Coupe gauche", "ref": "bassin", "main": [-0.06, 0.34, -0.48], "lame": [-0.27, -0.12, -0.96], "tranchant": [-0.27, -1, 0], "duree": 0.14},
+        {"nom": "Relever 3", "passage": true, "ref": "tete", "main": [0, 0.05, -0.36], "lame": [0, 0.97, -0.25], "tranchant": [0, 0, -1], "duree": 0.3},
+        {"nom": "Au-dessus 3", "passage": true, "ref": "tete", "main": [0, 0.34, -0.16], "lame": [0, 0.3, 0.95], "tranchant": [0, 1, 0], "duree": 0.22},
+        {"nom": "Armé 3", "ref": "tete", "main": [0, 0.29, 0.03], "lame": [0, -0.75, 0.66], "tranchant": [0, 1, 0], "duree": 0.22},
+        {"nom": "Haut 3", "passage": true, "ref": "tete", "main": [0.03, 0.3, -0.2], "lame": [0.08, 1, 0.05], "tranchant": [0, 0, -1], "duree": 0.12},
+        {"nom": "Passage 3", "passage": true, "ref": "tete", "main": [0.06, 0.1, -0.38], "lame": [0.2, 0.55, -0.81], "tranchant": [0.2, -1, -1], "duree": 0.08},
+        {"nom": "Coupe droite", "ref": "bassin", "main": [0.06, 0.34, -0.48], "lame": [0.27, -0.12, -0.96], "tranchant": [0.27, -1, 0], "duree": 0.14},
+        {"nom": "Lever 4", "passage": true, "ref": "epaule", "main": [0.3, 0.04, -0.3], "lame": [0.75, 0.5, -0.43], "tranchant": [-1, 0, 0], "bones": {"chest": [0, -15, 0]}, "duree": 0.4},
+        {"nom": "Armé 4", "ref": "epaule", "main": [0.32, -0.02, -0.12], "lame": [0.55, 0.05, 0.83], "tranchant": [-1, 0, 0], "bones": {"chest": [0, -28, 0]}, "duree": 0.4},
+        {"nom": "Côté", "passage": true, "ref": "epaule", "main": [0.3, -0.03, -0.38], "lame": [1, 0, -0.1], "tranchant": [0, 0, -1], "bones": {"chest": [0, -15, 0]}, "duree": 0.1},
+        {"nom": "Passage 4", "passage": true, "ref": "epaule", "main": [0.05, -0.04, -0.5], "lame": [0.2, 0, -1], "tranchant": [-1, 0, 0], "duree": 0.1},
+        {"nom": "Horizontale", "ref": "epaule", "main": [-0.28, -0.06, -0.38], "lame": [-0.75, 0, -0.66], "tranchant": [-1, 0, 0], "bones": {"chest": [0, 22, 0]}, "duree": 0.14},
+        {"nom": "Relever 5", "passage": true, "ref": "tete", "main": [-0.05, 0.18, -0.32], "lame": [-0.2, 0.95, -0.25], "tranchant": [0, 0, -1], "duree": 0.3},
+        {"nom": "Parade droite", "ref": "tete", "main": [0.16, 0.2, -0.04], "lame": [0.45, -0.6, 0.66], "tranchant": [-1, 1, 0], "bones": {"chest": [0, -12, 0]}, "duree": 0.5},
+        {"nom": "Haut 5", "passage": true, "ref": "tete", "main": [0.12, 0.18, -0.2], "lame": [0.35, 0.93, 0.1], "tranchant": [-1, 0, -1], "bones": {"chest": [0, -8, 0]}, "duree": 0.12},
+        {"nom": "Passage 5", "passage": true, "ref": "epaule", "main": [0.02, 0.02, -0.48], "lame": [-0.45, 0.45, -0.77], "tranchant": [-1, -1, 0], "duree": 0.1},
+        {"nom": "Diagonale 1", "ref": "bassin", "main": [-0.2, 0.22, -0.42], "lame": [-0.5, -0.4, -0.77], "tranchant": [-1, -1, 0], "bones": {"chest": [0, 15, 0]}, "duree": 0.14},
+        {"nom": "Relever 6", "passage": true, "ref": "tete", "main": [0.02, 0.18, -0.32], "lame": [0.1, 0.95, -0.25], "tranchant": [0, 0, -1], "duree": 0.3},
+        {"nom": "Parade gauche", "ref": "tete", "main": [-0.16, 0.2, -0.04], "lame": [-0.45, -0.6, 0.66], "tranchant": [1, 1, 0], "bones": {"chest": [0, 12, 0]}, "duree": 0.5},
+        {"nom": "Haut 6", "passage": true, "ref": "tete", "main": [-0.12, 0.18, -0.2], "lame": [-0.35, 0.93, 0.1], "tranchant": [1, 0, -1], "bones": {"chest": [0, 8, 0]}, "duree": 0.12},
+        {"nom": "Passage 6", "passage": true, "ref": "epaule", "main": [-0.02, 0.02, -0.48], "lame": [0.45, 0.45, -0.77], "tranchant": [1, -1, 0], "duree": 0.1},
+        {"nom": "Diagonale 2", "ref": "bassin", "main": [0.2, 0.22, -0.42], "lame": [0.5, -0.4, -0.77], "tranchant": [1, -1, 0], "bones": {"chest": [0, -15, 0]}, "duree": 0.14},
+        {"nom": "Garde", "posture": "kima_se", "duree": 0.6}
+      ]
+    },
+    "ieo_begi": {
+      "base": "jayeon_se",
+      "etapes": [
+        {"nom": "Départ", "posture": "jayeon_se"},
+        {"nom": "Lever", "passage": true, "ref": "tete", "main": [0, 0.02, -0.36], "lame": [0, 0.97, -0.26], "tranchant": [0, 0, -1], "duree": 0.4},
+        {"nom": "Au-dessus", "passage": true, "ref": "tete", "main": [0, 0.34, -0.16], "lame": [0, 0.3, 0.95], "tranchant": [0, 1, 0], "duree": 0.3},
+        {"nom": "Armé", "ref": "tete", "main": [0, 0.29, 0.03], "lame": [0, -0.75, 0.66], "tranchant": [0, 1, 0], "duree": 0.3},
+        {"nom": "Haut", "passage": true, "ref": "tete", "main": [0, 0.3, -0.2], "lame": [0, 1, 0.05], "tranchant": [0, 0, -1], "duree": 0.12, "racine": [0, -0.12]},
+        {"nom": "Passage", "passage": true, "ref": "tete", "main": [0, 0.1, -0.38], "lame": [0, 0.55, -0.83], "tranchant": [0, -1, -1], "duree": 0.08, "racine": [0, -0.24]},
+        {"nom": "Coupe en avançant", "ref": "bassin", "main": [0, 0.14, -0.52], "lame": [0, -0.45, -0.89], "tranchant": [0, -1, 0], "duree": 0.16, "racine": [0, -0.32]},
+        {"nom": "Relever 2", "passage": true, "ref": "tete", "main": [0, 0.05, -0.36], "lame": [0, 0.97, -0.25], "tranchant": [0, 0, -1], "duree": 0.28},
+        {"nom": "Au-dessus 2", "passage": true, "ref": "tete", "main": [0, 0.34, -0.16], "lame": [0, 0.3, 0.95], "tranchant": [0, 1, 0], "duree": 0.2},
+        {"nom": "Armé 2", "ref": "tete", "main": [0, 0.29, 0.03], "lame": [0, -0.75, 0.66], "tranchant": [0, 1, 0], "duree": 0.2},
+        {"nom": "Haut 2", "passage": true, "ref": "tete", "main": [0, 0.3, -0.2], "lame": [0, 1, 0.05], "tranchant": [0, 0, -1], "duree": 0.12, "racine": [0, -0.2]},
+        {"nom": "Passage 2", "passage": true, "ref": "tete", "main": [0, 0.1, -0.38], "lame": [0, 0.55, -0.83], "tranchant": [0, -1, -1], "duree": 0.08, "racine": [0, -0.08]},
+        {"nom": "Coupe en reculant", "ref": "bassin", "main": [0, 0.14, -0.52], "lame": [0, -0.45, -0.89], "tranchant": [0, -1, 0], "duree": 0.16, "racine": [0, 0]}
+      ]
     }
   }
 }

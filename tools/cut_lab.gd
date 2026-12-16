@@ -36,15 +36,22 @@ func _run() -> void:
 	var m = view.mannequin
 	_mq = MQ
 	_m = m
-	_base_pose = db.posture(spec.base).pose
 	var result := {}
 	for cid in spec.coupes:
-		# 1) Cible de chaque étape : poing, lame, tranchant, buste.
+		# Posture de base de la coupe (jambes) : celle du fichier, ou la sienne.
+		_base_pose = db.posture(str(spec.coupes[cid].get("base", spec.base))).pose
+		_root = Vector2.ZERO
+		# 1) Cible de chaque étape : poing, lame, tranchant, buste, déplacement.
 		var keys := []
 		for st in spec.coupes[cid].etapes:
 			var k := {"spec": st}
+			if st.has("racine"):  # pas en avant / en arrière : [x, z] du bassin (avant = -z)
+				_root = Vector2(float(st.racine[0]), float(st.racine[1]))
+			k.root = _root
 			if st.has("posture"):
-				k.pose = db.posture(st.posture).pose
+				k.pose = db.posture(st.posture).pose.duplicate(true)
+				if _root != Vector2.ZERO:
+					k.pose["root"] = {"pos": [_root.x, 0, _root.y]}
 				m.apply_pose(k.pose)
 				var sw: Node3D = m.joint("sword")
 				k.hand = sw.global_position
@@ -53,7 +60,7 @@ func _run() -> void:
 				k.bones = _quats(k.pose.get("bones", {}), ["chest", "spine"])
 			else:
 				k.bones = _quats(st.get("bones", {}), ["chest", "spine"])
-				_apply_base(k.bones)
+				_apply_base(k.bones, _root)
 				k.hand = _ref(m, str(st.ref)) + _v(st.main)
 				k.dir = _v(st.lame).normalized()
 				k.edge = _v(st.get("tranchant", [0, -1, 0])).normalized()
@@ -82,7 +89,8 @@ func _run() -> void:
 						var qa: Quaternion = p.bones.get(b, Quaternion.IDENTITY)
 						var qb: Quaternion = k.bones.get(b, Quaternion.IDENTITY)
 						bones[b] = qa.slerp(qb, t)
-					pose = _solve((p.hand as Vector3).lerp(k.hand, t), _slerp_dir(p.dir, k.dir, t), _slerp_dir(p.edge, k.edge, t), bones)
+					var root: Vector2 = (p.root as Vector2).lerp(k.root, t)
+					pose = _solve((p.hand as Vector3).lerp(k.hand, t), _slerp_dir(p.dir, k.dir, t), _slerp_dir(p.edge, k.edge, t), bones, root)
 				var entry := {"nom": k.spec.nom, "pose": pose, "duree": snappedf(dur, 0.001)}
 				if j < n or bool(k.spec.get("passage", false)):
 					entry.passage = true
@@ -106,6 +114,7 @@ func _run() -> void:
 var _mq
 var _m
 var _base_pose: Dictionary
+var _root := Vector2.ZERO
 
 
 func _quats(bones: Dictionary, only: Array) -> Dictionary:
@@ -117,19 +126,19 @@ func _quats(bones: Dictionary, only: Array) -> Dictionary:
 	return q
 
 
-## Jambes de la posture de base + buste donné.
-func _apply_base(bones: Dictionary) -> void:
+## Jambes de la posture de base + buste donné, bassin déplacé de `root`.
+func _apply_base(bones: Dictionary, root := Vector2.ZERO) -> void:
 	_m.apply_pose(_base_pose)
 	var q: Dictionary = _m.get_quats()
 	for b in bones:
 		q[b] = bones[b]
-	_m.apply_quats(q, Vector2.ZERO, "two_hands")
+	_m.apply_quats(q, root, "two_hands")
 
 
-func _solve(hand: Vector3, dir: Vector3, edge: Vector3, bones: Dictionary) -> Dictionary:
-	_apply_base(bones)
+func _solve(hand: Vector3, dir: Vector3, edge: Vector3, bones: Dictionary, root := Vector2.ZERO) -> Dictionary:
+	_apply_base(bones, root)
 	_m.aim_sword(hand, dir, edge)
-	return _mq.quats_to_pose(_m.get_quats(), "two_hands")
+	return _mq.quats_to_pose(_m.get_quats(), "two_hands", root)
 
 
 static func _slerp_dir(a: Vector3, b: Vector3, t: float) -> Vector3:

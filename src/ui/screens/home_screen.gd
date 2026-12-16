@@ -42,7 +42,7 @@ func _ready() -> void:
 	var nxt := ContentDB.next_grade(g.get("id", ""))
 	var gp := UiKit.panel(UiKit.PANEL_2, UiKit.RADIUS, 16)
 	var gh := UiKit.hbox(16)
-	gh.add_child(UiKit.swatch(Color(g.get("couleur_hex", "#888888")), 64, 22))
+	gh.add_child(UiKit.grade_swatch(g, 64, 22))
 	var gv := UiKit.vbox(2)
 	gv.add_child(UiKit.label("Grade actuel : " + str(g.get("fr", "?")), 22, UiKit.TEXT, true))
 	if not nxt.is_empty():

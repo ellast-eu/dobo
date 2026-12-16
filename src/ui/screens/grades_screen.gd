@@ -17,11 +17,13 @@ func _ready() -> void:
 		ord.custom_minimum_size.x = 28
 		ord.size_flags_vertical = SIZE_SHRINK_CENTER
 		h.add_child(ord)
-		h.add_child(UiKit.swatch(Color(g.couleur_hex), 64, 30))
-		var name := UiKit.label(g.fr, 24, UiKit.TEXT, g.id == current)
-		name.size_flags_horizontal = SIZE_EXPAND_FILL
-		name.size_flags_vertical = SIZE_SHRINK_CENTER
-		h.add_child(name)
+		h.add_child(UiKit.grade_swatch(g, 64, 30))
+		var names := UiKit.vbox(0)
+		names.size_flags_horizontal = SIZE_EXPAND_FILL
+		names.size_flags_vertical = SIZE_SHRINK_CENTER
+		names.add_child(UiKit.label(g.fr, 24, UiKit.TEXT, g.id == current))
+		names.add_child(UiKit.label(ContentDB.level_label(g), 16, UiKit.MUTED))
+		h.add_child(names)
 		if g.id == current:
 			h.add_child(_tag("actuel", UiKit.GOLD))
 		elif g.id == ContentDB.next_grade(current).get("id", ""):

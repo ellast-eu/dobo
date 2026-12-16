@@ -34,7 +34,7 @@ func show_item(item: Dictionary) -> void:
 
 	var head := UiKit.hbox(16)
 	if item.has("swatch"):
-		head.add_child(UiKit.swatch(item.swatch, 64, 32))
+		head.add_child(UiKit.grade_swatch(item.swatch, 64, 32) if item.swatch is Dictionary else UiKit.swatch(item.swatch, 64, 32))
 	var big := UiKit.label(str(item.get("big", "")), 72 if str(item.get("big", "")).length() <= 6 else 44, UiKit.TEXT, true, true)
 	head.add_child(big)
 	_content.add_child(head)

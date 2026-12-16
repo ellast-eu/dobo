@@ -6,7 +6,7 @@ extends RefCounted
 ##   speak               texte coréen à prononcer (vide = pas de bouton)
 ##   verified            false => badge « à vérifier »
 ##   flags               avertissements supplémentaires (Array[String])
-##   swatch              couleur de ceinture (Color)
+##   swatch              couleur (Color) ou grade (Dictionary, ceintures bicolores)
 ##   sections            [{title, big?, sub?, speak?, lines?: Array[String]}]
 ##   lead                texte principal (description), en clair
 ##   notes               lignes de texte libre (sources, remarques)
@@ -181,8 +181,8 @@ static func from_grade(g: Dictionary) -> Dictionary:
 		flags.append(str(g.todo))
 	return {
 		"big": g.fr,
-		"sub": "Keup (grade de couleur)" if g.type == "keup" else "Dan",
-		"swatch": Color(g.couleur_hex),
+		"sub": ContentDB.level_label(g),
+		"swatch": g,
 		"verified": bool(g.verified),
 		"flags": flags,
 		"sections": sections,

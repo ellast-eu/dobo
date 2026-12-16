@@ -41,7 +41,7 @@ func _fill() -> void:
 func _row(v: Dictionary) -> Button:
 	var h := UiKit.hbox(14)
 	var g := ContentDB.grade(v.grade_min)
-	h.add_child(UiKit.swatch(Color(g.get("couleur_hex", "#888888")), 10, 36))
+	h.add_child(UiKit.grade_swatch(g, 10, 36))
 	var ko := UiKit.label(v.hangeul if v.hangeul != "" else "—", 26, UiKit.TEXT, true)
 	ko.custom_minimum_size.x = 140
 	ko.size_flags_vertical = SIZE_SHRINK_CENTER

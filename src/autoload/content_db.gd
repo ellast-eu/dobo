@@ -190,6 +190,13 @@ func source_of(file: String) -> String:
 	return str(meta.get(file, {}).get("_source", ""))
 
 
+## Niveau d'un grade : « Cho keup · débutant », « Jung keup · intermédiaire »…
+func level_label(g: Dictionary) -> String:
+	var levels: Dictionary = meta.get("grades.json", {}).get("_niveaux", {})
+	var fallback := "Keup (grade de couleur)" if g.get("type", "") == "keup" else "Dan"
+	return str(levels.get(g.get("niveau", ""), fallback))
+
+
 func note_of(file: String) -> String:
 	return str(meta.get(file, {}).get("_note", ""))
 

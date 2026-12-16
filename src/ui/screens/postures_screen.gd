@@ -93,7 +93,7 @@ func _show_list() -> void:
 func _row(p: Dictionary, current: String) -> Button:
 	var h := UiKit.hbox(14)
 	var g := ContentDB.grade(p.grade_min)
-	h.add_child(UiKit.swatch(Color(g.get("couleur_hex", "#888888")), 10, 36))
+	h.add_child(UiKit.grade_swatch(g, 10, 36))
 	var ko := UiKit.label(p.hangeul, 24, UiKit.TEXT, true)
 	ko.custom_minimum_size.x = 130
 	ko.size_flags_vertical = SIZE_SHRINK_CENTER
@@ -261,7 +261,7 @@ func _show_cuts() -> void:
 func _cut_row(c: Dictionary, current: String) -> Button:
 	var h := UiKit.hbox(14)
 	var g := ContentDB.grade(c.grade_min)
-	h.add_child(UiKit.swatch(Color(g.get("couleur_hex", "#888888")), 10, 36))
+	h.add_child(UiKit.grade_swatch(g, 10, 36))
 	var ko := UiKit.label(c.hangeul, 24, UiKit.TEXT, true)
 	ko.custom_minimum_size.x = 130
 	ko.size_flags_vertical = SIZE_SHRINK_CENTER

@@ -75,6 +75,21 @@ func test_grades() -> void:
 	check(db.default_grade_id() == "blanche", "grade par défaut = blanche")
 	check(db.next_grade("blanche").get("id") == "jaune", "blanche -> jaune")
 	check(db.next_grade("noire_1dan").is_empty(), "pas de grade après 1er dan")
+	var order := []
+	for g in db.grades:
+		order.append(g.id)
+	check(order == ["blanche", "jaune", "orange", "verte", "bleue", "rouge_bleue", "marron", "rouge", "rouge_noire", "noire_1dan"],
+		"progression des ceintures : %s" % [order])
+	check(db.next_grade("bleue").get("id") == "rouge_bleue", "bleue -> rouge-bleu")
+	check(db.next_grade("rouge").get("id") == "rouge_noire", "rouge -> rouge-noir")
+	check(db.grade("rouge_bleue").has("couleur2_hex") and db.grade("rouge_noire").has("couleur2_hex"), "ceintures bicolores")
+	check(db.level_label(db.grade("verte")).begins_with("Jung keup"), "verte : niveau intermédiaire")
+	check(db.level_label(db.grade("noire_1dan")) == "Dan", "1er dan : niveau dan")
+	var sw := UiKit.grade_swatch(db.grade("rouge_bleue"), 40, 20)
+	check(sw is VBoxContainer and sw.get_child_count() == 2, "pastille bicolore en deux bandes")
+	sw.free()
+	for pid in ["jiha_se", "geumgye_se"]:
+		check(db.posture(pid).grade_min == "blanche", "%s au programme de la blanche" % pid)
 	check(db.is_at_or_below("blanche", "jaune"), "blanche <= jaune")
 	check(not db.is_at_or_below("orange", "jaune"), "orange > jaune")
 	check(not db.hangeul_verified("vocab.json"), "hangeul vocab signalé non validé")

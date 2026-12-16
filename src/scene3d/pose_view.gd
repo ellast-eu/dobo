@@ -101,7 +101,7 @@ func _init() -> void:
 
 
 func _ready() -> void:
-	mannequin.set_belt_color(Color(ContentDB.grade(ContentDB.current_grade_id()).get("couleur_hex", "#ffffff")))
+	mannequin.set_belt_grade(ContentDB.grade(ContentDB.current_grade_id()))
 	Settings.changed.connect(_on_setting_changed)
 	_update_camera()
 	_update_guides()
@@ -128,7 +128,7 @@ func set_look(id: String) -> void:
 	ghost = Mannequin.new(true, id)
 	ghost.visible = false
 	_vp.add_child(ghost)
-	mannequin.set_belt_color(Color(ContentDB.grade(ContentDB.current_grade_id()).get("couleur_hex", "#ffffff")))
+	mannequin.set_belt_grade(ContentDB.grade(ContentDB.current_grade_id()))
 	mannequin.apply_quats(q, Vector2(hips.x, hips.z), grip)
 	if ghost_pose != null:
 		set_ghost_pose(ghost_pose)
@@ -139,7 +139,7 @@ func _on_setting_changed(key: String) -> void:
 	if key == "combattant":
 		set_look(str(Settings.get_value("combattant")))
 	elif key == "current_grade":
-		mannequin.set_belt_color(Color(ContentDB.grade(ContentDB.current_grade_id()).get("couleur_hex", "#ffffff")))
+		mannequin.set_belt_grade(ContentDB.grade(ContentDB.current_grade_id()))
 
 ## Affiche une pose (Dictionary de postures.json, ou null = repos), avec transition.
 func show_pose(pose: Variant, animate := true) -> void:

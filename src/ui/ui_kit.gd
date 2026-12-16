@@ -389,6 +389,33 @@ static func swatch(color: Color, w := 44, h := 22) -> Panel:
 	return p
 
 
+## Pastille d'une ceinture : une couleur, ou deux bandes pour les ceintures
+## bicolores (rouge-bleu, rouge-noir : couleur_hex en haut, couleur2_hex en bas).
+static func grade_swatch(g: Dictionary, w := 44, h := 22) -> Control:
+	var top := Color(g.get("couleur_hex", "#888888"))
+	if not g.has("couleur2_hex"):
+		return swatch(top, w, h)
+	var v := VBoxContainer.new()
+	v.add_theme_constant_override("separation", 0)
+	v.custom_minimum_size = Vector2(w, h)
+	v.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+	v.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	for i in 2:
+		var p := Panel.new()
+		p.custom_minimum_size = Vector2(w, h / 2.0)
+		p.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		var st := box(top if i == 0 else Color(g.couleur2_hex), 0, LINE.lightened(0.25), 0)
+		if i == 0:
+			st.corner_radius_top_left = 6
+			st.corner_radius_top_right = 6
+		else:
+			st.corner_radius_bottom_left = 6
+			st.corner_radius_bottom_right = 6
+		p.add_theme_stylebox_override("panel", st)
+		v.add_child(p)
+	return v
+
+
 ## Ligne de liste cliquable : un Button qui contient une HBox de contenu.
 static func row_button(content: Control, min_h := 76) -> Button:
 	var b := Button.new()

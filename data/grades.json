@@ -1,18 +1,18 @@
 {
-  "_source": "Couleurs : club Villemomble Haidong Gumdo (affilié France).",
+  "_source": "Ordre, couleurs et niveaux : vérifiés sur la documentation d'un club (document interne, non reproduit).",
   "_note": "Les keup (ceintures de couleur) sont délivrés par le professeur du club ; le dan (ceinture noire) passe par un examen national.",
   "current_grade": "blanche",
+  "_niveaux": {"cho": "Cho keup · débutant", "jung": "Jung keup · intermédiaire", "goh": "Goh keup · avancé", "dan": "Dan"},
   "grades": [
-    { "id": "blanche", "type": "keup", "ordre": 1, "fr": "Ceinture blanche", "couleur_hex": "#F5F5F5",
-      "a_reviser_pour_suivant": ["cmd_charyeot", "cmd_gyeongnye", "cmd_junbi", "cmd_baro", "cmd_sijak", "cmd_geuman", "cmd_baldo", "cmd_chakgeom", "numbers:1-10", "kima_se", "jayeon_se", "daedo_se", "sodo_se", "jocheon_se", "coupe_jeongmyeon"],
-      "programme_examen": "Règles de courtoisie (salut, garde-à-vous) + postures de base (kibon jase) - à confirmer",
-      "verified": false },
-    { "id": "jaune",  "type": "keup", "ordre": 2, "fr": "Ceinture jaune",  "couleur_hex": "#F2C230", "programme_examen": null, "verified": false },
-    { "id": "orange", "type": "keup", "ordre": 3, "fr": "Ceinture orange", "couleur_hex": "#E8822A", "programme_examen": null, "verified": false },
-    { "id": "verte",  "type": "keup", "ordre": 4, "fr": "Ceinture verte",  "couleur_hex": "#3E9B4F", "programme_examen": null, "verified": false },
-    { "id": "bleue",  "type": "keup", "ordre": 5, "fr": "Ceinture bleue",  "couleur_hex": "#2F6DB5", "programme_examen": null, "verified": false },
-    { "id": "rouge",  "type": "keup", "ordre": 6, "fr": "Ceinture rouge",  "couleur_hex": "#C0392B", "programme_examen": null, "verified": false, "todo": "existe-t-elle dans la progression France ?" },
-    { "id": "marron", "type": "keup", "ordre": 7, "fr": "Ceinture marron", "couleur_hex": "#6E4B2A", "programme_examen": null, "verified": false },
-    { "id": "noire_1dan", "type": "dan", "ordre": 8, "fr": "Ceinture noire 1er dan", "couleur_hex": "#111111", "programme_examen": "Examen national", "verified": false }
+    {"id": "blanche", "type": "keup", "ordre": 1, "fr": "Ceinture blanche", "couleur_hex": "#F5F5F5", "a_reviser_pour_suivant": ["cmd_charyeot", "cmd_gyeongnye", "cmd_junbi", "cmd_baro", "cmd_sijak", "cmd_geuman", "cmd_baldo", "cmd_chakgeom", "numbers:1-10", "kima_se", "jayeon_se", "daedo_se", "sodo_se", "jocheon_se", "geumgye_se", "jiha_se", "coupe_jeongmyeon"], "programme_examen": "Règles de courtoisie (salut, garde-à-vous) + postures de base (kibon jase) - à confirmer", "verified": false, "niveau": "cho", "todo": "Programme d'examen à faire valider en cours."},
+    {"id": "jaune", "type": "keup", "ordre": 2, "fr": "Ceinture jaune", "couleur_hex": "#F2C230", "niveau": "cho", "programme_examen": null, "verified": true},
+    {"id": "orange", "type": "keup", "ordre": 3, "fr": "Ceinture orange", "couleur_hex": "#E8822A", "niveau": "cho", "programme_examen": null, "verified": true},
+    {"id": "verte", "type": "keup", "ordre": 4, "fr": "Ceinture verte", "couleur_hex": "#3E9B4F", "niveau": "jung", "programme_examen": null, "verified": true},
+    {"id": "bleue", "type": "keup", "ordre": 5, "fr": "Ceinture bleue", "couleur_hex": "#2F6DB5", "niveau": "jung", "programme_examen": null, "verified": true},
+    {"id": "rouge_bleue", "type": "keup", "ordre": 6, "fr": "Ceinture rouge-bleu", "couleur_hex": "#C0392B", "couleur2_hex": "#2F6DB5", "niveau": "jung", "programme_examen": null, "verified": true},
+    {"id": "marron", "type": "keup", "ordre": 7, "fr": "Ceinture marron", "couleur_hex": "#9A6B42", "niveau": "goh", "programme_examen": null, "verified": true},
+    {"id": "rouge", "type": "keup", "ordre": 8, "fr": "Ceinture rouge", "couleur_hex": "#C0392B", "niveau": "goh", "programme_examen": null, "verified": true},
+    {"id": "rouge_noire", "type": "keup", "ordre": 9, "fr": "Ceinture rouge-noir", "couleur_hex": "#151515", "couleur2_hex": "#C0392B", "niveau": "goh", "programme_examen": null, "verified": true},
+    {"id": "noire_1dan", "type": "dan", "ordre": 10, "fr": "Ceinture noire 1er dan", "couleur_hex": "#111111", "niveau": "dan", "programme_examen": "Examen national", "verified": true}
   ]
 }

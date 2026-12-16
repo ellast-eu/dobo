@@ -93,6 +93,9 @@ var ghost := false
 
 var _materials: Array[StandardMaterial3D] = []
 var _belt_mat: StandardMaterial3D
+var _belt_mat2: StandardMaterial3D  # bande du bas (ceintures bicolores)
+var _belt_shader: ShaderMaterial  # ceinture de la pratiquante
+var _belt_split := 0.0  # séparation des deux bandes, au-dessus du bassin
 var _skin_root: Node3D
 var _skel: Skeleton3D
 var _bone := {}  # pivot -> indice de l'os
@@ -236,8 +239,19 @@ func update_derived() -> void:
 		_sync_skin()
 
 
-func set_belt_color(c: Color) -> void:
+func set_belt_color(c: Color, bottom := Color(0, 0, 0, 0)) -> void:
+	var c2 := c if bottom.a == 0.0 else bottom
 	_belt_mat.albedo_color = c
+	_belt_mat2.albedo_color = c2
+	if _belt_shader:
+		_belt_shader.set_shader_parameter("top", c)
+		_belt_shader.set_shader_parameter("bottom", c2)
+
+
+## Couleur(s) de la ceinture d'un grade (bande du haut, bande du bas).
+func set_belt_grade(g: Dictionary) -> void:
+	set_belt_color(Color(g.get("couleur_hex", "#ffffff")),
+		Color(g.couleur2_hex) if g.has("couleur2_hex") else Color(0, 0, 0, 0))
 
 
 ## Matériaux translucides pour la comparaison « fantôme ».
@@ -317,14 +331,16 @@ func _build() -> void:
 	var blocks := ghost or _skel == null  # la pratiquante remplace les blocs
 	var hips := _pivot("hips", self, Vector3(0, hips_rest_y, 0))
 	_belt_mat = _mat(Color("#f2f2f2"))
+	_belt_mat2 = _mat(Color("#f2f2f2"))
 	if blocks:
 		_part(hips, _box(Vector3(0.30, 0.16, 0.18)), Vector3(0, -0.02, 0), COL_PANTS)
-		var belt := MeshInstance3D.new()
-		belt.mesh = _box(Vector3(0.315, 0.05, 0.195))
-		belt.position = Vector3(0, 0.07, 0)
-		belt.material_override = _belt_mat
-		belt.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF if ghost else GeometryInstance3D.SHADOW_CASTING_SETTING_ON
-		hips.add_child(belt)
+		for i in 2:  # deux bandes : une seule couleur, ou ceinture bicolore
+			var belt := MeshInstance3D.new()
+			belt.mesh = _box(Vector3(0.315, 0.025, 0.195))
+			belt.position = Vector3(0, 0.0825 - 0.025 * i, 0)
+			belt.material_override = _belt_mat if i == 0 else _belt_mat2
+			belt.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF if ghost else GeometryInstance3D.SHADOW_CASTING_SETTING_ON
+			hips.add_child(belt)
 
 	var spine := _pivot("spine", hips, offsets.spine)
 	var chest := _pivot("chest", spine, offsets.chest)
@@ -365,7 +381,7 @@ func _build() -> void:
 		add_child(_skin_root)
 		for mi: MeshInstance3D in _skin_root.find_children("*", "MeshInstance3D", true, false):
 			if mi.name.begins_with("ceinture"):
-				mi.material_override = _belt_mat
+				mi.material_override = _belt_material(mi)
 	elif _skin_root:
 		_skin_root.free()
 		_skin_root = null
@@ -453,6 +469,38 @@ func _load_skin() -> void:
 				m.cull_mode = BaseMaterial3D.CULL_DISABLED
 
 
+const BELT_SHADER := """
+shader_type spatial;
+uniform vec4 top : source_color = vec4(1.0);
+uniform vec4 bottom : source_color = vec4(1.0);
+uniform float split = 1.0;
+varying float h;
+void vertex() { h = VERTEX.y; }
+void fragment() {
+	ALBEDO = (h >= split ? top : bottom).rgb;
+	ROUGHNESS = 0.85;
+}
+"""
+
+
+## Ceinture de la pratiquante : bande du haut / bande du bas, séparées à
+## mi-hauteur de la ceinture ; la séparation suit le bassin (_sync_skin).
+## Le nœud se partage, les pans prennent la couleur du bas.
+func _belt_material(mi: MeshInstance3D) -> ShaderMaterial:
+	if _belt_shader == null:
+		var sh := Shader.new()
+		sh.code = BELT_SHADER
+		_belt_shader = ShaderMaterial.new()
+		_belt_shader.shader = sh
+		_belt_shader.set_shader_parameter("top", _belt_mat.albedo_color)
+		_belt_shader.set_shader_parameter("bottom", _belt_mat2.albedo_color)
+	if mi.name == "ceinture":
+		# hauteur de la séparation au-dessus de l'os du bassin, au repos
+		var box := mi.mesh.get_aabb()
+		_belt_split = box.position.y + box.size.y / 2.0 - _skel.get_bone_global_rest(_bone["hips"]).origin.y
+	return _belt_shader
+
+
 ## Recopie l'attitude des pivots sur les os du personnage.
 func _sync_skin() -> void:
 	if not is_inside_tree():
@@ -469,6 +517,8 @@ func _sync_skin() -> void:
 		_skel.set_bone_pose_position(_bone[j], local.origin)
 		_skel.set_bone_pose_rotation(_bone[j], local.basis.get_rotation_quaternion())
 		_skel.set_bone_pose_scale(_bone[j], Vector3.ONE)
+	if _belt_shader:  # la séparation des bandes suit le bassin
+		_belt_shader.set_shader_parameter("split", (glob["hips"] as Transform3D).origin.y + _belt_split)
 
 
 func _pivot(name: String, parent: Node3D, pos: Vector3) -> Node3D:

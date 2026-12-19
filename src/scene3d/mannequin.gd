@@ -57,14 +57,9 @@ const COL_SKIN := Color("#c4a88c")
 const COL_WOOD := Color("#9a6b3f")
 const COL_HILT := Color("#3a2a20")
 
-## Apparences proposées dans les Réglages (identifiant -> libellé).
-const SKINS := {
-	"mannequin": "Mannequin",
-	"eleve": "Élève",
-	"confirmee": "Confirmée",
-	"maitresse": "Experte",
-	"combattante": "Combattante",
-}
+## Apparences proposées dans les Réglages, montrées par leur vignette
+## (assets/pratiquantes/vignette_<id>.png, tools/vignettes.gd).
+const SKINS := ["mannequin", "eleve", "confirmee", "maitresse", "combattante"]
 const SKIN_DIR := "res://assets/pratiquantes/"
 const LIMBS := ["upper_arm.R", "forearm.R", "hand.R", "upper_arm.L", "forearm.L", "hand.L",
 	"thigh.R", "shin.R", "thigh.L", "shin.L"]
@@ -125,8 +120,9 @@ func _process(_delta: float) -> void:
 		_sync_skin()
 
 
-static func skin_label(id: String) -> String:
-	return SKINS.get(id, SKINS.mannequin)
+static func skin_thumbnail(id: String) -> Texture2D:
+	var path := SKIN_DIR + "vignette_%s.png" % id
+	return load(path) if ResourceLoader.exists(path) else null
 
 
 # --- API ------------------------------------------------------------------
@@ -463,7 +459,8 @@ func _load_skin() -> void:
 		mi.cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON
 		for i in mi.mesh.get_surface_count():
 			var m := mi.mesh.surface_get_material(i) as BaseMaterial3D
-			if m and m.transparency != BaseMaterial3D.TRANSPARENCY_DISABLED:
+			# Yeux : la coque de la cornée est transparente dans la texture.
+			if m and (m.transparency != BaseMaterial3D.TRANSPARENCY_DISABLED or mi.name.begins_with("yeux")):
 				m.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA_SCISSOR
 				m.alpha_scissor_threshold = 0.45
 				m.cull_mode = BaseMaterial3D.CULL_DISABLED
